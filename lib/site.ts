@@ -19,8 +19,8 @@ export const SITE = {
 
   // ── FILL THESE IN ────────────────────────────────────────────────────────
   operator: 'The Vinh Nguyen Trong',
-  street: 'Passstraße 113',
-  city: '52070 Aachen',
+  street: 'Süsterfeldstraße 200',
+  city: '52072 Aachen-Laurensberg',
   country: 'Deutschland',
   phone: '',
   vatId: '',
