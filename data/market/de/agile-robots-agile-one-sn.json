@@ -111,6 +111,62 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 7,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s3"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s3"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 421.2,
+   "unit": "Wh",
+   "conditions": "9 Ah",
+   "sourceId": "s3"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "quick-swappable",
+   "sourceId": "s3"
+  },
+  {
+   "key": "runtime_h",
+   "label": "Runtime",
+   "value": 2,
+   "unit": "h",
+   "conditions": "approx.",
+   "sourceId": "s3"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "3D LiDAR MID-360S at the waist",
+   "sourceId": "s3"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model",
+   "value": true,
+   "unit": null,
+   "conditions": "URDF and USD for Isaac Sim and Isaac Lab",
+   "sourceId": "s3"
   }
  ],
  "capabilities": {
@@ -126,7 +182,7 @@
   "handsIncluded": true,
   "armPayloadKg": 3,
   "carryPayloadKg": null,
-  "runtimeH": null,
+  "runtimeH": 2,
   "ipRating": null,
   "sdk": "NVIDIA Isaac GR00T, URDF and USD assets",
   "notes": [
@@ -135,7 +191,8 @@
   ],
   "sourceIds": [
    "s1",
-   "s2"
+   "s2",
+   "s3"
   ]
  },
  "images": [
@@ -203,7 +260,7 @@
    "title": "Agile ONE SN product page",
    "publisher": "Agile Robots SE",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -219,12 +276,22 @@
    "title": "Agile ONE SN",
    "publisher": "MegaRobotics",
    "kind": "seller",
-   "checkedAt": "2026-11-18"
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [
   "Price and order route from the beginning of 2027.",
   "The product page shows its spec numbers only as graphics; the values here come from the launch release."
  ],
- "checkedAt": "2026-11-06"
+ "checkedAt": "2026-11-06",
+ "researchEvidence": [
+  {
+   "field": "runtime_h",
+   "value": 2,
+   "sourceId": "s3",
+   "quote": "Li-ion, 9 Ah / 421.2 Wh, quick-swappable; approx. 2 h runtime",
+   "basis": "approx.",
+   "checkedAt": "2026-12-15"
+  }
+ ]
 }

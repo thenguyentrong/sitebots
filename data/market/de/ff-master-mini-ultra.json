@@ -118,6 +118,30 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Replaceable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "direct charging or replaceable battery",
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "Computing power (top tier)",
+   "value": 200,
+   "unit": "TOPS",
+   "conditions": "top of three tiers 48 / 117 / 200 TOPS; record is the Jetson AGX Orin tier",
+   "sourceId": "s6"
   }
  ],
  "capabilities": {
@@ -200,7 +224,7 @@
    "title": "FF Master Mini product page (Master Mini Ultra spec table)",
    "publisher": "Faraday Future",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -233,6 +257,14 @@
    "publisher": "Roboter Deutschland (Robots International)",
    "kind": "seller",
    "checkedAt": "2026-11-06"
+  },
+  {
+   "id": "s6",
+   "url": "https://robotics.ff.com/us/ff-master-mini/",
+   "title": "Faraday Future",
+   "publisher": "Faraday Future",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

@@ -94,9 +94,9 @@
   {
    "key": "dof_total",
    "label": "DOF",
-   "value": 30,
+   "value": 31,
    "unit": null,
-   "conditions": null,
+   "conditions": "body DOF of the New Version, excluding optional hands (47 with hands)",
    "sourceId": "s1"
   },
   {
@@ -169,6 +169,70 @@
    "value": "2 x RK3588 + NVIDIA Orin NX (157 TOPS)",
    "unit": null,
    "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DoF per hand",
+   "value": "10 active + 6 passive DOF in the hands (as stated, total)",
+   "unit": null,
+   "conditions": "optional dexterous hands; page adds 16 to the 31 body DOF for 47 total, so the figure is for both hands",
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 157,
+   "unit": "TOPS",
+   "conditions": "Jetson Orin NX 16GB high-performance module",
+   "sourceId": "s1"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "RGB camera for interaction, stereo RGB camera, RGB-D camera, rear-view camera, LiDAR, head touch sensor, microphone array",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "listed for Ultra column",
+   "sourceId": "s1"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "replaceable battery",
+   "sourceId": "s1"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak knee torque",
+   "value": 120,
+   "unit": "N·m",
+   "conditions": "peak knee torque, not a rating for every joint",
+   "sourceId": "s1"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 18,
+   "unit": "months",
+   "conditions": "Ultra (New Version) column",
    "sourceId": "s1"
   }
  ],
@@ -281,7 +345,7 @@
    "title": "AGIBOT X2 series product page and specification table",
    "publisher": "AGIBOT",
    "kind": "manufacturer",
-   "checkedAt": "2026-10-02"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",

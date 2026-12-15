@@ -105,10 +105,10 @@
   {
    "key": "max_speed_ms",
    "label": "Speed",
-   "value": 1.11,
+   "value": 2,
    "unit": "m/s",
-   "conditions": "at least 4 km/h",
-   "sourceId": "s1"
+   "conditions": "at least (stated as ≥2 m/s)",
+   "sourceId": "s4"
   },
   {
    "key": "peak_torque_nm",
@@ -180,6 +180,22 @@
    "value": 20,
    "unit": null,
    "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": "hip x3, knee x1, ankle x2",
+   "sourceId": "s4"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "3D LiDAR in the standard sensor suite",
    "sourceId": "s4"
   }
  ],
@@ -295,7 +311,7 @@
    "title": "MagicBot Gen1 - General-Purpose Humanoid AI Robot | MagicLabMagicLab - China Supplier",
    "publisher": "MagicLab",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

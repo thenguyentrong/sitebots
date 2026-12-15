@@ -126,6 +126,38 @@
    "unit": "kg",
    "conditions": "per hand (single-hand payload), approx.; maker GR-1 documentation; pose not stated",
    "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 7,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DoF per hand",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 5.25,
+   "unit": "h",
+   "conditions": "stated as 315 min",
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -152,7 +184,8 @@
    "Short runtime: about 45 minutes of walking per charge.",
    "Hand type and payload are not stated by the seller; the image shows hands but whether they grasp is not documented.",
    "No longer on the maker website; check spare parts and support before buying."
-  ]
+  ],
+  "ros2": true
  },
  "images": [
   {
@@ -214,7 +247,7 @@
    "title": "About GR-1 | Fourier 文档中心",
    "publisher": "Fourier",
    "kind": "manufacturer",
-   "checkedAt": "2026-10-21"
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

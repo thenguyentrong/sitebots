@@ -176,6 +176,62 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DOF per leg",
+   "value": 5,
+   "unit": null,
+   "conditions": "H1: hip 3, knee 1, ankle 1",
+   "sourceId": "s1"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak joint torque",
+   "value": 360,
+   "unit": "N·m",
+   "conditions": "knee torque, about",
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "3D LiDAR standard",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_total",
+   "label": "Total DOF",
+   "value": 18,
+   "unit": null,
+   "conditions": "H1 column, seller table",
+   "sourceId": "s2"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": "unitree_ros2 feature pack lists H1",
+   "sourceId": "s10"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level joint API",
+   "value": true,
+   "unit": null,
+   "conditions": "H1 uses unitree_go idl",
+   "sourceId": "s11"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model published",
+   "value": true,
+   "unit": null,
+   "conditions": "H1 listed in unitree_mujoco",
+   "sourceId": "s11"
   }
  ],
  "capabilities": {
@@ -260,7 +316,7 @@
    "title": "Unitree H1 / H1-2 product page and parameters",
    "publisher": "Unitree Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -268,7 +324,7 @@
    "title": "Unitree H1 / H1-2 humanoid robot at Generation Robots",
    "publisher": "Generation Robots",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",
@@ -325,6 +381,22 @@
    "publisher": "OpenELAB",
    "kind": "seller",
    "checkedAt": "2026-11-06"
+  },
+  {
+   "id": "s10",
+   "url": "https://github.com/unitreerobotics/unitree_ros2",
+   "title": "Unitree Robotics",
+   "publisher": "Unitree Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s11",
+   "url": "https://github.com/unitreerobotics/unitree_mujoco",
+   "title": "Unitree Robotics",
+   "publisher": "Unitree Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "researchEvidence": [

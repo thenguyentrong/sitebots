@@ -64,7 +64,8 @@ export function CompareBar() {
     <div className="pointer-events-none fixed inset-x-0 bottom-4 z-30 flex justify-center px-4">
       <div className="pointer-events-auto flex max-w-full flex-wrap items-center gap-2 rounded-2xl border border-edge bg-card p-2 pl-3 shadow-float">
         <span className="eyebrow mr-1">{t.bar}</span>
-        {items.map((it) => (
+        {items.length > 6 ? <span className="text-xs text-muted">+{items.length - 5}</span> : null}
+        {items.slice(-Math.min(items.length, items.length > 6 ? 5 : 6)).map((it) => (
           <button
             key={it.id}
             type="button"

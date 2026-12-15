@@ -139,6 +139,62 @@
    "conditions": null,
    "sourceId": "s1",
    "quote": "Duale Akkupacks mit autonomer Ladefunktion"
+  },
+  {
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 7,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s3"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": "stated for A3 Ultra on the maker store",
+   "sourceId": "s4"
+  },
+  {
+   "key": "arm_payload_kg",
+   "label": "Payload per arm",
+   "value": 5,
+   "unit": "kg",
+   "conditions": "up to, per arm",
+   "sourceId": "s3"
+  },
+  {
+   "key": "runtime_h",
+   "label": "Runtime",
+   "value": 8,
+   "unit": "h",
+   "conditions": "up to",
+   "sourceId": "s3"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 2,
+   "unit": "h",
+   "conditions": "no more than",
+   "sourceId": "s3"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 1152,
+   "unit": "Wh",
+   "conditions": null,
+   "sourceId": "s3"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 700,
+   "unit": "TOPS",
+   "conditions": "up to",
+   "sourceId": "s3"
   }
  ],
  "capabilities": {
@@ -152,19 +208,23 @@
   "arms": 2,
   "hands": "dexterous",
   "handsIncluded": true,
-  "armPayloadKg": null,
+  "armPayloadKg": 5,
   "carryPayloadKg": null,
-  "runtimeH": null,
+  "runtimeH": 8,
   "ipRating": null,
   "sdk": "Open developer platform for secondary development (per Bipedal)",
   "sourceIds": [
-   "s1"
+   "s1",
+   "s3"
   ],
   "notes": [
    "Rough ground: Bipedal lists 'All-Terrain Perceptual Walking'; outdoor: GPS-RTK 'für Zentimetergenauigkeit im Freien'. No IP rating is given.",
    "Beyond-line-of-sight teleoperation is listed.",
    "Arm payload and runtime are not on the Bipedal page; the standard A3 Ultra record quotes 5 kg hand payload and about 8 h."
-  ]
+  ],
+  "swappable_battery": true,
+  "lidar": true,
+  "ros2": true
  },
  "images": [
   {
@@ -202,11 +262,45 @@
    "publisher": "RBTX marketplace (igus SE & Co. KG)",
    "kind": "seller",
    "checkedAt": "2026-11-18"
+  },
+  {
+   "id": "s3",
+   "url": "https://www.generationrobots.com/en/404481-agibot-a3-ultra-humanoid-robot.html",
+   "title": "Generation Robots",
+   "publisher": "Generation Robots",
+   "kind": "seller",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s4",
+   "url": "https://store.agibot.com/products/a3u",
+   "title": "AGIBOT",
+   "publisher": "AGIBOT",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [
   "Price of the developer version and how it differs from the standard A3 Ultra (record agibot-a3-ultra).",
   "Arm payload and runtime for this configuration."
  ],
- "checkedAt": "2026-11-18"
+ "checkedAt": "2026-11-18",
+ "researchEvidence": [
+  {
+   "field": "arm_payload_kg",
+   "value": 5,
+   "sourceId": "s3",
+   "quote": "7 DoF per arm and payload of up to 5 kg per arm",
+   "basis": "up to, per arm",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "field": "runtime_h",
+   "value": 8,
+   "sourceId": "s3",
+   "quote": "Runtime: up to 8 hours depending on operating conditions",
+   "basis": "up to",
+   "checkedAt": "2026-12-15"
+  }
+ ]
 }

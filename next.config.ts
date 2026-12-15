@@ -88,7 +88,7 @@ const nextConfig: NextConfig = {
   // URL, which is why German has its own (/de/...) and the HTML never depends on a cookie or on
   // Accept-Language: proxy.ts sends a German browser to /de before the cache is asked.
   async headers() {
-    const catalogue = ['/', '/robots/:path*', '/brands/:path*', '/market/:path*', '/compare', '/use-cases'];
+    const catalogue = ['/', '/robots/:path*', '/brands/:path*', '/market/:path*', '/compare', '/compare/bipeds', '/use-cases'];
     const german = catalogue.map(source => source === '/' ? '/de' : '/de' + source);
     return [...catalogue, ...german, '/sitemap.xml'].map(source => ({
       source,

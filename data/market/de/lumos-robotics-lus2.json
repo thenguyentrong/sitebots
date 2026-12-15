@@ -146,6 +146,46 @@
    "unit": "m/s",
    "conditions": "As listed by RBTX; not stated on the maker page",
    "sourceId": "s7"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "waist_dof",
+   "label": "Waist DoF",
+   "value": 1,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 275,
+   "unit": "TOPS",
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "3D LiDAR + binocular depth camera",
+   "sourceId": "s1"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": "seller text",
+   "sourceId": "s7"
   }
  ],
  "capabilities": {
@@ -214,7 +254,7 @@
    "title": "Lumos LUS 2",
    "publisher": "Lumos Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -262,7 +302,7 @@
    "title": "RBTX (igus SE & Co. KG)",
    "publisher": "RBTX (igus SE & Co. KG)",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s8",

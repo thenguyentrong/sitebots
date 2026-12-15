@@ -137,6 +137,78 @@
    "unit": null,
    "conditions": "relative humidity 10-90%, no condensation",
    "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s6"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak knee torque",
+   "value": 270,
+   "unit": "N·m",
+   "conditions": "peak knee torque",
+   "sourceId": "s6"
+  },
+  {
+   "key": "arm_payload_kg",
+   "label": "Payload per arm",
+   "value": 1.5,
+   "unit": "kg",
+   "conditions": "rated, per arm, excluding end effector (Lite column)",
+   "sourceId": "s2"
+  },
+  {
+   "key": "compute",
+   "label": "Compute",
+   "value": "16-core high-performance CPU",
+   "unit": null,
+   "conditions": "basic board; no high-compute board on Lite",
+   "sourceId": "s2"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": false,
+   "unit": null,
+   "conditions": "store lists perception as not supported on Lite",
+   "sourceId": "s2"
+  },
+  {
+   "key": "ip_rating",
+   "label": "IP rating",
+   "value": "IP5X",
+   "unit": null,
+   "conditions": "joint module only",
+   "sourceId": "s2"
+  },
+  {
+   "key": "max_slope_deg",
+   "label": "Max slope",
+   "value": 8,
+   "unit": "%",
+   "conditions": "maximum operating gradient (4.57 degrees)",
+   "sourceId": "s2"
+  },
+  {
+   "key": "max_step_cm",
+   "label": "Max step height",
+   "value": 2,
+   "unit": "cm",
+   "conditions": "stated as 20 mm, maximum obstacle crossing height",
+   "sourceId": "s2"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 12,
+   "unit": "months",
+   "conditions": "or 3,000 hours of use, whichever comes first",
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -150,10 +222,10 @@
   "arms": 0,
   "hands": "none",
   "handsIncluded": false,
-  "armPayloadKg": null,
+  "armPayloadKg": 1.5,
   "carryPayloadKg": null,
   "runtimeH": 1.5,
-  "ipRating": null,
+  "ipRating": "IP5X",
   "sdk": null,
   "sourceIds": [
    "s1",
@@ -248,7 +320,7 @@
    "title": "AGIBOT A2 Lite (store)",
    "publisher": "AGIBOT",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",
@@ -273,6 +345,14 @@
    "publisher": "Bipedal GmbH",
    "kind": "seller",
    "checkedAt": "2026-11-06"
+  },
+  {
+   "id": "s6",
+   "url": "https://www.agibot.com/products/A2_Ultra",
+   "title": "AGIBOT",
+   "publisher": "AGIBOT",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [],
@@ -285,6 +365,22 @@
    "quote": "Ensure the robot is used in a flat environment, avoiding excessively high or low temperatures, humid conditions, steep slopes, surfaces with significant elevation changes, fragile surfaces, and areas prone to vibration.",
    "basis": "maker store FAQ for A2 Lite: flat environment only, no steep slopes or elevation changes; spec: max obstacle 20 mm, max gradient 8%",
    "checkedAt": "2026-10-21"
+  },
+  {
+   "field": "arm_payload_kg",
+   "value": 1.5,
+   "sourceId": "s2",
+   "quote": "Single-arm rated load 1.5kg (excluding end effector)",
+   "basis": "rated, per arm, excluding end effector (Lite column)",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "field": "ip_rating",
+   "value": "IP5X",
+   "sourceId": "s2",
+   "quote": "IP Rating Joint Module: IP5X",
+   "basis": "joint module only",
+   "checkedAt": "2026-12-15"
   }
  ]
 }

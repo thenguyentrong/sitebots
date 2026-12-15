@@ -54,10 +54,98 @@
   {
    "key": "sensors",
    "label": "Sensors",
-   "value": "Head depth camera, LiDAR, waist camera",
+   "value": "Gemini 335L depth camera, Livox Mid-360 lidar, IMU, 6-microphone array",
+   "unit": null,
+   "conditions": "advanced edition",
+   "sourceId": "s4"
+  },
+  {
+   "key": "height_m",
+   "label": "Height",
+   "value": 1.73,
+   "unit": "m",
+   "conditions": "advanced edition",
+   "sourceId": "s4"
+  },
+  {
+   "key": "weight_kg",
+   "label": "Weight",
+   "value": 63.5,
+   "unit": "kg",
+   "conditions": "advanced edition",
+   "sourceId": "s4"
+  },
+  {
+   "key": "dof_total",
+   "label": "Total DoF",
+   "value": 29,
+   "unit": null,
+   "conditions": "without end effectors; advanced edition",
+   "sourceId": "s4"
+  },
+  {
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 7,
    "unit": null,
    "conditions": null,
-   "sourceId": "s1"
+   "sourceId": "s4"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DoF per hand",
+   "value": "2-finger gripper, 1 DoF",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "max_speed_ms",
+   "label": "Max speed (running)",
+   "value": 5,
+   "unit": "km/h",
+   "conditions": "running speed; walking 0.4 m/s",
+   "sourceId": "s4"
+  },
+  {
+   "key": "battery",
+   "label": "Battery",
+   "value": "60 V, 6 Ah, at least 500 cycles",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "runtime_h",
+   "label": "Runtime",
+   "value": 1,
+   "unit": "h",
+   "conditions": "walking endurance",
+   "sourceId": "s4"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 1.5,
+   "unit": "h",
+   "conditions": "at most",
+   "sourceId": "s4"
+  },
+  {
+   "key": "compute",
+   "label": "Compute",
+   "value": "Lower unit: Intel Core Ultra 7 255H, 64 GB DDR5; upper unit: NVIDIA Orin NX",
+   "unit": null,
+   "conditions": "advanced edition",
+   "sourceId": "s4"
   }
  ],
  "capabilities": {
@@ -73,16 +161,18 @@
   "handsIncluded": true,
   "armPayloadKg": null,
   "carryPayloadKg": 20,
-  "runtimeH": null,
+  "runtimeH": 1,
   "ipRating": null,
   "sdk": null,
   "sourceIds": [
-   "s1"
+   "s1",
+   "s4"
   ],
   "notes": [
    "Specs are taken from the Chinese-language spec graphic on the maker page.",
    "Height, weight and runtime not stated on the page."
-  ]
+  ],
+  "lidar": true
  },
  "images": [
   {
@@ -160,7 +250,7 @@
    "title": "KUAVO 5 product page",
    "publisher": "Leju Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -176,12 +266,30 @@
    "title": "Prexel B.V. (DF Prexel Robotics)",
    "publisher": "Prexel B.V. (DF Prexel Robotics)",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s4",
+   "url": "https://kuavo.lejurobot.com/manual/en/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/%E4%BA%94%E4%BB%A3%E4%BA%A7%E5%93%81/KUAVO_5%20%E8%BF%9B%E9%98%B6%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/",
+   "title": "Leju Robotics",
+   "publisher": "Leju Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [
   "Does Leju have any European distributor?",
   "Height, weight, runtime and price not published in English."
  ],
- "checkedAt": "2026-10-02"
+ "checkedAt": "2026-10-02",
+ "researchEvidence": [
+  {
+   "field": "runtime_h",
+   "value": 1,
+   "sourceId": "s4",
+   "quote": "60V1h6Ah≥500次≤1.5h",
+   "basis": "walking endurance",
+   "checkedAt": "2026-12-15"
+  }
+ ]
 }

@@ -200,6 +200,22 @@
    "unit": null,
    "conditions": "Bipedal: standard version uses AGIBOT's released functions only, no platform-level secondary development",
    "sourceId": "s4"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": "excluding hands",
+   "sourceId": "s2"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak knee torque",
+   "value": 320,
+   "unit": "Nm",
+   "conditions": "knee joints, peak",
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -311,7 +327,7 @@
    "title": "AGIBOT A3 (store, specifications and FAQ)",
    "publisher": "AGIBOT",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -319,7 +335,7 @@
    "title": "AGIBOT A3 Humanoid Robot (Generation Robots)",
    "publisher": "Generation Robots",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",
@@ -351,7 +367,7 @@
    "title": "RBTX (igus)",
    "publisher": "RBTX (igus)",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

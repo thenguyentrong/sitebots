@@ -174,6 +174,78 @@
    "unit": "m/s",
    "conditions": "product manual; the maker's product page says 2 m/s, RBTX lists 0.4 m/s",
    "sourceId": "s7"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s7"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 2,
+   "unit": "h",
+   "conditions": "max, stated as ≤2 h",
+   "sourceId": "s7"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 117,
+   "unit": "TOPS",
+   "conditions": "Education column",
+   "sourceId": "s7"
+  },
+  {
+   "key": "operating_temp_c",
+   "label": "Operating temperature",
+   "value": "-10 to 45",
+   "unit": null,
+   "conditions": "degrees Celsius",
+   "sourceId": "s7"
+  },
+  {
+   "key": "noise_db",
+   "label": "Walking noise",
+   "value": 70,
+   "unit": "dB",
+   "conditions": "max, stated as ≤70 dB while walking",
+   "sourceId": "s7"
+  },
+  {
+   "key": "ce_marking",
+   "label": "CE marking",
+   "value": true,
+   "unit": null,
+   "conditions": "listed as CE/FCC certification",
+   "sourceId": "s7"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 12,
+   "unit": "months",
+   "conditions": "stated as 1 year; extended warranty available",
+   "sourceId": "s1"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model published",
+   "value": true,
+   "unit": null,
+   "conditions": "URDF and MJCF (XML) of K1 22 DoF",
+   "sourceId": "s8"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": "seller lists Python, ROS, ROS2, API / SDK compatibility for all K1 versions",
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -235,7 +307,7 @@
    "title": "Booster K1 product page",
    "publisher": "Booster Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -243,7 +315,7 @@
    "title": "Humanoider Roboter Booster K1",
    "publisher": "Generation Robots",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",
@@ -283,7 +355,15 @@
    "title": "Booster Robotics",
    "publisher": "Booster Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s8",
+   "url": "https://github.com/BoosterRobotics/booster_assets",
+   "title": "Booster Robotics",
+   "publisher": "Booster Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [],

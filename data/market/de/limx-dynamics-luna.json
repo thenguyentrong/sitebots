@@ -173,6 +173,54 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DoF per hand",
+   "value": 6,
+   "unit": null,
+   "conditions": "optional 5-finger hand; standard is a fist-shaped hand",
+   "sourceId": "s2"
+  },
+  {
+   "key": "compute",
+   "label": "Compute",
+   "value": "Motion control RK3588 / 16G / 256G; perception RK3588 / 8G / 32G",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "6-axis IMU (self-developed), RGB camera",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "reach_m",
+   "label": "Arm length (with hand)",
+   "value": 69,
+   "unit": "cm",
+   "conditions": "arm length with hand, used as reach",
+   "sourceId": "s2"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 12,
+   "unit": "months",
+   "conditions": null,
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -260,7 +308,7 @@
    "title": "LimX Luna specifications",
    "publisher": "LimX Dynamics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",

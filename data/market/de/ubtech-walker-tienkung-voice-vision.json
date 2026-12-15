@@ -125,6 +125,46 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "battery",
+   "label": "Battery",
+   "value": "30Ah + 3Ah",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 275,
+   "unit": "TOPS",
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "max_speed_ms",
+   "label": "Max speed",
+   "value": 10,
+   "unit": "km/h",
+   "conditions": "up to",
+   "sourceId": "s2"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 12,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -151,7 +191,10 @@
   "notes": [
    "4-DOF arms without wrists; RobotShop calls the hands non-functional, so it cannot pick objects and is recorded with 0 working arms.",
    "For locomotion, speech and vision research."
-  ]
+  ],
+  "ros2": true,
+  "low_level_api": true,
+  "simulation_model": true
  },
  "images": [
   {
@@ -204,7 +247,7 @@
    "title": "UBtech Walker Tienkung",
    "publisher": "Terra Robotics",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",

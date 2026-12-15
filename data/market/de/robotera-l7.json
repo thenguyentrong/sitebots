@@ -148,6 +148,38 @@
    "unit": "h",
    "conditions": "RBTX spec table only; no maker figure found",
    "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 900,
+   "unit": "Wh",
+   "conditions": "calculated from the printed 60 V and 15 Ah; page does not print Wh",
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 275,
+   "unit": "TOPS",
+   "conditions": "Orin; the page also lists 80 TOPS (x86) separately and does not sum them",
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "3D LiDAR equipped",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -203,7 +235,7 @@
    "title": "ROBOTERA L7 product page",
    "publisher": "RobotEra",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",

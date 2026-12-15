@@ -154,6 +154,38 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": false,
+   "unit": null,
+   "conditions": "Education Edition has no 3D LiDAR (shown as /); Navigation Edition has it",
+   "sourceId": "s1"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level interfaces open",
+   "value": true,
+   "unit": null,
+   "conditions": "maker highlight text",
+   "sourceId": "s1"
+  },
+  {
+   "key": "arm_length_mm",
+   "label": "Single-arm length (upper arm + forearm)",
+   "value": 470,
+   "unit": "mm",
+   "conditions": "Education Edition",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -209,7 +241,7 @@
    "title": "PM01 product page",
    "publisher": "EngineAI",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",

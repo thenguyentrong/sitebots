@@ -103,6 +103,62 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 5,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 475,
+   "unit": "Wh",
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 3.5,
+   "unit": "h",
+   "conditions": "about",
+   "sourceId": "s4"
+  },
+  {
+   "key": "compute",
+   "label": "Compute",
+   "value": "Intel Core i7-13700H, 16 GB RAM, 512 GB NVMe",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "Stereo camera (optional), 6-axis IMU",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak joint torque",
+   "value": 144,
+   "unit": "Nm",
+   "conditions": null,
+   "sourceId": "s4"
   }
  ],
  "capabilities": {
@@ -180,7 +236,7 @@
    "title": "Fourier N1 product page",
    "publisher": "Fourier",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -204,7 +260,7 @@
    "title": "About Fourier N1 | Fourier 文档中心",
    "publisher": "Fourier",
    "kind": "manufacturer",
-   "checkedAt": "2026-10-21"
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

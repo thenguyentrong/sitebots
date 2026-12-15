@@ -217,6 +217,54 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 157,
+   "unit": "TOPS",
+   "conditions": "Orin NX perception module; optional AGX Orin backpack is 275 TOPS",
+   "sourceId": "s2"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level API",
+   "value": true,
+   "unit": null,
+   "conditions": "joint-level and end-effector control",
+   "sourceId": "s2"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model",
+   "value": true,
+   "unit": null,
+   "conditions": "URDF; Isaac Sim, MuJoCo, Gazebo",
+   "sourceId": "s1"
+  },
+  {
+   "key": "reach_m",
+   "label": "Arm length",
+   "value": 70,
+   "unit": "cm",
+   "conditions": "arm length, used as reach",
+   "sourceId": "s2"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 12,
+   "unit": "months",
+   "conditions": null,
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -304,7 +352,7 @@
    "title": "LimX Oli product page",
    "publisher": "LimX Dynamics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -312,7 +360,7 @@
    "title": "LimX Oli specifications",
    "publisher": "LimX Dynamics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",

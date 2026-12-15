@@ -99,6 +99,78 @@
    "unit": "h",
    "conditions": "walking, continuous at 0.5 m/s; third column of the table is X2 EDU (same value for X2 Ultra and X2 Ultra new version)",
    "sourceId": "s4"
+  },
+  {
+   "key": "weight_kg",
+   "label": "Weight",
+   "value": 33,
+   "unit": "kg",
+   "conditions": "about; X2 EDU column",
+   "sourceId": "s4"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "max_speed_ms",
+   "label": "Max speed",
+   "value": 1.8,
+   "unit": "m/s",
+   "conditions": "max; daily use at most 0.8 m/s",
+   "sourceId": "s4"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 1.5,
+   "unit": "h",
+   "conditions": "at most",
+   "sourceId": "s4"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 421,
+   "unit": "Wh",
+   "conditions": "about",
+   "sourceId": "s4"
+  },
+  {
+   "key": "compute",
+   "label": "Compute",
+   "value": "RK3588",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "No camera, depth camera, lidar or touch sensor listed (N/A in spec table)",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "operating_temp_c",
+   "label": "Operating temperature",
+   "value": "-10 to 40",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak joint torque",
+   "value": 120,
+   "unit": "Nm",
+   "conditions": null,
+   "sourceId": "s4"
   }
  ],
  "capabilities": {
@@ -125,7 +197,10 @@
   "notes": [
    "Only a clamp end effector is supported on the EDU; dexterous hands, interaction and perception modules are not (AGIBOT developer docs).",
    "Payload 3 kg only in a specific posture; at most 1 kg across the full workspace."
-  ]
+  ],
+  "swappable_battery": true,
+  "lidar": false,
+  "simulation_model": true
  },
  "images": [],
  "evidence": [
@@ -148,7 +223,7 @@
    "title": "AGIBOT Unveils Four New Products at WAIC 2026",
    "publisher": "AGIBOT",
    "kind": "manufacturer",
-   "checkedAt": "2026-10-02"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -172,7 +247,7 @@
    "title": "1.2 Robot Specifications — AimDK_X2 1.1.0 documentation",
    "publisher": "AGIBOT (AimDK X2 developer documentation)",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s5",

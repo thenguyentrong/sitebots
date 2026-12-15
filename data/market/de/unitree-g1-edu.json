@@ -219,6 +219,78 @@
    "unit": null,
    "conditions": "EDU versions",
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DOF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "3D LiDAR standard",
+   "value": true,
+   "unit": null,
+   "conditions": "Depth camera + 3D LiDAR",
+   "sourceId": "s1"
+  },
+  {
+   "key": "max_speed_ms",
+   "label": "Max travel speed",
+   "value": 2,
+   "unit": "m/s",
+   "conditions": "up to; seller listing text",
+   "sourceId": "s4"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model published",
+   "value": true,
+   "unit": null,
+   "conditions": "G1 listed in unitree_mujoco",
+   "sourceId": "s11"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DOF per hand",
+   "value": 7,
+   "unit": null,
+   "conditions": "Dex3-1 three-fingered hand",
+   "sourceId": "s1"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak joint torque",
+   "value": 120,
+   "unit": "N·m",
+   "conditions": "knee joint, EDU column; largest joint motor",
+   "sourceId": "s1"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 18,
+   "unit": "months",
+   "conditions": "EDU column",
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "Compute (TOPS)",
+   "value": 100,
+   "unit": "TOPS",
+   "conditions": "EDU versions with Orin NX, per seller listing",
+   "sourceId": "s4"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level joint API",
+   "value": true,
+   "unit": null,
+   "conditions": "EDU / secondary development",
+   "sourceId": "s11"
   }
  ],
  "capabilities": {
@@ -308,7 +380,7 @@
    "title": "Unitree G1 product page and parameters",
    "publisher": "Unitree Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -332,7 +404,7 @@
    "title": "Unitree G1 humanoid robot at Generation Robots",
    "publisher": "Generation Robots",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s5",
@@ -381,6 +453,14 @@
    "publisher": "Funduino GmbH",
    "kind": "seller",
    "checkedAt": "2026-11-06"
+  },
+  {
+   "id": "s11",
+   "url": "https://github.com/unitreerobotics/unitree_mujoco",
+   "title": "Unitree Robotics",
+   "publisher": "Unitree Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ]
 }

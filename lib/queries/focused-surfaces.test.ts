@@ -1,6 +1,6 @@
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 import { PGlite } from '@electric-sql/pglite';
-import { getCompareColumns, getCompareRows } from './compare';
+import { COMPARE_MAX, getCompareColumns, getCompareRows } from './compare';
 import { getManufacturer, listManufacturers } from './manufacturers';
 import { getRobotDetail, listRobotPaths } from './robots';
 
@@ -75,9 +75,9 @@ describe('public catalogue surfaces preserve mobile robots in the focused scope'
     // A catalogue id still works when no market record speaks for that exact configuration.
     expect((await getCompareColumns([mobileArm])).columns.map((column) => column.id)).toEqual([mobileArm]);
   });
-  it('keeps the first four robots and counts the rest, and drops ids outside the focused scope', async () => {
+  it('keeps every robot up to the limit and drops ids outside the focused scope', async () => {
     const { columns, robots } = await getCompareColumns([humanoid, dog, mobileArm, 'acr-ironbot', 'unitree-go2-w']);
-    expect(columns).toHaveLength(4);
+    expect(columns).toHaveLength(Math.min(5, COMPARE_MAX));
     expect(robots).toBe(5);
     expect((await getCompareColumns([excluded])).columns).toEqual([]);
   });

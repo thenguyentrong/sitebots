@@ -140,6 +140,86 @@
    "conditions": "company plan, reported by Reuters via TechNode",
    "sourceId": "s4",
    "quote": "Production of the Agile ONE S and ONE SN models is scheduled to begin by the end of 2026"
+  },
+  {
+   "key": "dof_total",
+   "label": "Total DoF",
+   "value": 31,
+   "unit": null,
+   "conditions": "body, without hands",
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 7,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DoF per hand",
+   "value": "optional: 2-finger gripper 1 DoF; four-finger hand 9 DoF",
+   "unit": null,
+   "conditions": "optional end effectors; seller page says 13 DoF for the four-finger hand",
+   "sourceId": "s2"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 421.2,
+   "unit": "Wh",
+   "conditions": "9 Ah, 46.8 V nominal",
+   "sourceId": "s1"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "quick-swappable",
+   "sourceId": "s1"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "3D LiDAR MID-360S (360°), RGB-D camera in head, RGB-D cameras on waist and back, optional wrist cameras, six-microphone array",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "3D LiDAR MID-360S standard",
+   "sourceId": "s1"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model",
+   "value": true,
+   "unit": null,
+   "conditions": "URDF and USD",
+   "sourceId": "s1"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak joint torque",
+   "value": 140,
+   "unit": "N·m",
+   "conditions": null,
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -230,7 +310,7 @@
    "title": "Agile ONE S",
    "publisher": "MegaRobotics",
    "kind": "seller",
-   "checkedAt": "2026-11-18"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -238,7 +318,7 @@
    "title": "The open reference humanoid platform: Agile ONE S",
    "publisher": "Agile Robots",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-18"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",

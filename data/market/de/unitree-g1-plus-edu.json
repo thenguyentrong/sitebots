@@ -141,6 +141,46 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DOF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "3D LiDAR standard",
+   "value": true,
+   "unit": null,
+   "conditions": "3D laser radar",
+   "sourceId": "s1"
+  },
+  {
+   "key": "head_dof",
+   "label": "Head DOF",
+   "value": 2,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 18,
+   "unit": "months",
+   "conditions": "G1+ EDU column",
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DOF per hand",
+   "value": 7,
+   "unit": null,
+   "conditions": "G1+ EDU column; different dexterous hands can be added",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -217,7 +257,7 @@
    "title": "Unitree G1+ product page and parameters",
    "publisher": "Unitree Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",

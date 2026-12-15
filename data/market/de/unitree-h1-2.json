@@ -130,6 +130,46 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DOF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": "H1-2: hip 3, knee 1, ankle 2",
+   "sourceId": "s1"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak joint torque",
+   "value": 360,
+   "unit": "N·m",
+   "conditions": "knee torque, about",
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "3D LiDAR standard",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level joint API",
+   "value": true,
+   "unit": null,
+   "conditions": "EDU / secondary development",
+   "sourceId": "s5"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model published",
+   "value": true,
+   "unit": null,
+   "conditions": "H1-2 named as supported robot",
+   "sourceId": "s5"
   }
  ],
  "capabilities": {
@@ -192,7 +232,7 @@
    "title": "Unitree H1 / H1-2 product page and parameters",
    "publisher": "Unitree Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -217,6 +257,14 @@
    "publisher": "OpenELAB",
    "kind": "seller",
    "checkedAt": "2026-11-06"
+  },
+  {
+   "id": "s5",
+   "url": "https://github.com/unitreerobotics/unitree_mujoco",
+   "title": "Unitree Robotics",
+   "publisher": "Unitree Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ]
 }

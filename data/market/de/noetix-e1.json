@@ -58,6 +58,22 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "about 5 s per swap",
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 67,
+   "unit": "TOPS",
+   "conditions": "EDU Edition",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -118,7 +134,7 @@
    "title": "E1 Bipedal Humanoid Robot",
    "publisher": "Noetix Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",

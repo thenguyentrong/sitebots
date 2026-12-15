@@ -1,10 +1,11 @@
 'use client';
 
 import { useSyncExternalStore } from 'react';
+import { COMPARE_LIMIT } from './limit';
 
 export type CompareItem = { id: string; name: string };
 const KEY = 'sitebots.compare';
-const MAX = 4;
+const MAX = COMPARE_LIMIT;
 const EMPTY = { items: [] as CompareItem[], ready: false };
 let snapshot = EMPTY;
 const listeners = new Set<() => void>();

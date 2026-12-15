@@ -100,6 +100,30 @@
    "unit": "h",
    "conditions": "maker figure",
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "max_speed_ms",
+   "label": "Max speed",
+   "value": 2,
+   "unit": "m/s",
+   "conditions": "more than 2 m/s, hardware supported; stated on the maker page for the 2026 Education and Navigation editions",
+   "sourceId": "s1"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "stated on the maker page for the 2026 editions",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -154,7 +178,7 @@
    "title": "PM01 product page",
    "publisher": "EngineAI",
    "kind": "manufacturer",
-   "checkedAt": "2026-10-02"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -162,7 +186,7 @@
    "title": "EngineAI - PM01 Basic Humanoid Robot",
    "publisher": "Research Robots (RoboSavvy)",
    "kind": "seller",
-   "checkedAt": "2026-10-02"
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

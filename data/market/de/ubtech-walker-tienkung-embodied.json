@@ -140,6 +140,46 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "battery",
+   "label": "Battery",
+   "value": "30Ah + 3Ah",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 550,
+   "unit": "TOPS",
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "max_speed_ms",
+   "label": "Max speed",
+   "value": 10,
+   "unit": "km/h",
+   "conditions": "up to",
+   "sourceId": "s2"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 12,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -167,7 +207,10 @@
    "Research and education platform; UBTECH sells it under AI Education, RobotShop under the name Walker E Pro.",
    "The 3 kg payload is per hand, from UBTECH's product page.",
    "Runtime about 3 h continuous, 6 h standby (RobotShop and Terra)."
-  ]
+  ],
+  "ros2": true,
+  "low_level_api": true,
+  "simulation_model": true
  },
  "images": [
   {
@@ -219,7 +262,7 @@
    "title": "Walker Tienkung product page",
    "publisher": "UBTECH Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -227,7 +270,7 @@
    "title": "UBtech Walker Tienkung",
    "publisher": "Terra Robotics",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",

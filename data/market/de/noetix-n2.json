@@ -132,6 +132,46 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 360,
+   "unit": "Wh",
+   "conditions": "48 V x 7.5 Ah, both printed on the maker page",
+   "sourceId": "s1"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 67,
+   "unit": "TOPS",
+   "conditions": "EDU Edition",
+   "sourceId": "s1"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level control API",
+   "value": true,
+   "unit": null,
+   "conditions": "seller text: APIs for high- and low-level motion control on a closed platform",
+   "sourceId": "s2"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "3D vision sensors",
+   "unit": null,
+   "conditions": "seller text, no detail",
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -149,7 +189,7 @@
   "carryPayloadKg": 5,
   "runtimeH": 2,
   "ipRating": null,
-  "sdk": null,
+  "sdk": "Python, C++, ROS, Linux; APIs for high- and low-level motion control",
   "sourceIds": [
    "s1",
    "s2"
@@ -195,7 +235,7 @@
    "title": "N2 Bipedal Humanoid Robot",
    "publisher": "Noetix Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -203,7 +243,7 @@
    "title": "NOETIX N2 humanoid robot on RBTX",
    "publisher": "igus SE & Co. KG (RBTX)",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

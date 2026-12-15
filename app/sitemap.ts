@@ -28,6 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/', changeFrequency: 'weekly' as const, priority: 1 },
     { path: '/robots', changeFrequency: 'weekly' as const, priority: 0.9 },
     { path: '/use-cases', changeFrequency: 'weekly' as const, priority: 0.8 },
+    { path: '/compare/bipeds', changeFrequency: 'weekly' as const, priority: 0.8 },
     { path: '/advisor', changeFrequency: 'monthly' as const, priority: 0.7 },
     ...market.map((robot) => ({ path: `/market/${robot.id}`, lastModified: robot.checkedAt, changeFrequency: 'monthly' as const, priority: 0.7 })),
     { path: '/brands', changeFrequency: 'weekly' as const, priority: 0.6 },

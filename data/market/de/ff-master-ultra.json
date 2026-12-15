@@ -66,10 +66,10 @@
   {
    "key": "max_speed_ms",
    "label": "Maximum speed",
-   "value": 1.8,
+   "value": 2,
    "unit": "m/s",
-   "conditions": null,
-   "sourceId": "s1"
+   "conditions": "Ultra column",
+   "sourceId": "s6"
   },
   {
    "key": "peak_torque_nm",
@@ -134,6 +134,38 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "Computing power",
+   "value": 150,
+   "unit": "TOPS",
+   "conditions": "Ultra column; the same page headline says \"157 TOPS\", so the page contradicts itself",
+   "sourceId": "s6"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "LiDAR x1 in Ultra column",
+   "sourceId": "s6"
+  },
+  {
+   "key": "max_step_cm",
+   "label": "Stair step height",
+   "value": 10,
+   "unit": "cm",
+   "conditions": "Ultra column of the spec table",
+   "sourceId": "s6"
+  },
+  {
+   "key": "max_slope_deg",
+   "label": "Slope walking",
+   "value": 15,
+   "unit": "deg",
+   "conditions": "up to; Ultra column",
+   "sourceId": "s6"
   }
  ],
  "capabilities": {
@@ -215,7 +247,7 @@
    "title": "FF Master product page (Master Ultra spec table)",
    "publisher": "Faraday Future",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -248,6 +280,14 @@
    "publisher": "Roboter Deutschland (Robots International)",
    "kind": "seller",
    "checkedAt": "2026-11-06"
+  },
+  {
+   "id": "s6",
+   "url": "https://robotics.ff.com/us/ff-master/",
+   "title": "Faraday Future",
+   "publisher": "Faraday Future",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

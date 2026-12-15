@@ -102,6 +102,46 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI computing power",
+   "value": 2070,
+   "unit": "TOPS",
+   "conditions": "up to; NVIDIA Jetson AGX Thor",
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "sensor list names 3D LiDAR",
+   "sourceId": "s1"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Open whole-body motor control",
+   "value": true,
+   "unit": null,
+   "conditions": "open whole-body motor control and sensor interfaces",
+   "sourceId": "s1"
+  },
+  {
+   "key": "simulation_model",
+   "label": "URDF model",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -186,7 +226,7 @@
    "title": "UBtech Walker Tienkung DEX Humanoider Roboter (Inklusive Hebegestell)",
    "publisher": "Terra Robotics",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -194,7 +234,7 @@
    "title": "UBTECH partners with collaborators to accelerate global expansion (Terra Robotics, ROSSMANN)",
    "publisher": "UBTECH Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",

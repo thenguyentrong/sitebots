@@ -126,6 +126,54 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DoF per hand",
+   "value": "2-finger parallel gripper 1 DoF; Seed RH8D 7 DoF; Inspire RH56 6 DoF",
+   "unit": null,
+   "conditions": "end-effector options, not all included",
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute",
+   "label": "Computing",
+   "value": "Control PC and multimedia PC: Intel i7, 32GB RAM, 1 TB SSD each; NVIDIA Jetson GPU optional",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level control access",
+   "value": true,
+   "unit": null,
+   "conditions": "Research access level: real-time loop, ros2_control with access to actuator PIDs",
+   "sourceId": "s1"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model (URDF/MJCF)",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -199,7 +247,7 @@
    "title": "KANGAROO product page and technical specifications",
    "publisher": "PAL Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",

@@ -184,6 +184,54 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s5"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": false,
+   "unit": null,
+   "conditions": "optional, not standard",
+   "sourceId": "s4"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 12,
+   "unit": "months",
+   "conditions": "stated as 1 year; extended warranty available",
+   "sourceId": "s4"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model published",
+   "value": true,
+   "unit": null,
+   "conditions": "URDF and MJCF (XML) of T2 31 DoF",
+   "sourceId": "s6"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": "seller: native ROS 2 integration",
+   "sourceId": "s3"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level API open",
+   "value": true,
+   "unit": null,
+   "conditions": "seller: open high-level and low-level APIs",
+   "sourceId": "s3"
   }
  ],
  "capabilities": {
@@ -192,7 +240,7 @@
   "tracks": false,
   "levelFloors": true,
   "roughGround": null,
-  "stairs": null,
+  "stairs": true,
   "outdoor": null,
   "arms": 2,
   "hands": "dexterous",
@@ -260,7 +308,7 @@
    "title": "Booster T2 at Generation Robots (DE shop)",
    "publisher": "Generation Robots",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s4",
@@ -268,7 +316,23 @@
    "title": "Booster T2 product page",
    "publisher": "Booster Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s5",
+   "url": "https://docs.booster.tech/docs/product-manual/t2/getting-started/specifications/",
+   "title": "Booster Robotics",
+   "publisher": "Booster Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s6",
+   "url": "https://github.com/BoosterRobotics/booster_assets",
+   "title": "Booster Robotics",
+   "publisher": "Booster Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [
@@ -276,5 +340,15 @@
   "Payload per arm: 3 kg or 5 kg?",
   "The maker page does not list this hand option by name; the 73 DOF value comes from sellers."
  ],
- "checkedAt": "2026-11-06"
+ "checkedAt": "2026-11-06",
+ "researchEvidence": [
+  {
+   "field": "stairs",
+   "value": true,
+   "sourceId": "s3",
+   "quote": "Bewegung auf Stufen und Steigungen",
+   "basis": "seller text: movement on steps and slopes",
+   "checkedAt": "2026-12-15"
+  }
+ ]
 }

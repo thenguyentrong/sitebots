@@ -147,6 +147,46 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "reach_m",
+   "label": "Arm reach",
+   "value": 0.596,
+   "unit": "m",
+   "conditions": "stated as 596 mm per arm, excluding electric gripper",
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 6,
+   "unit": "TOPS",
+   "conditions": "Standard edition, Rockchip RK3588",
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": false,
+   "unit": null,
+   "conditions": "Flagship edition only, not in Standard",
+   "sourceId": "s1"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -164,7 +204,7 @@
   "carryPayloadKg": null,
   "runtimeH": 2,
   "ipRating": null,
-  "sdk": null,
+  "sdk": "ROS 2, C++ SDK, Python SDK, Docker",
   "sourceIds": [
    "s1",
    "s2"
@@ -249,7 +289,7 @@
    "title": "DOBOT LUMO humanoid robot",
    "publisher": "Dobot",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",

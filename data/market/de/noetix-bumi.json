@@ -124,6 +124,38 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s2"
+  },
+  {
+   "key": "dof_lower_limb",
+   "label": "Lower-limb DoF (both legs)",
+   "value": 12,
+   "unit": null,
+   "conditions": "hip 3x2, knee 1x2, ankle 2x2",
+   "sourceId": "s1"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 244.8,
+   "unit": "Wh",
+   "conditions": "48 V x 5.1 Ah, both printed on the maker page",
+   "sourceId": "s1"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute",
+   "label": "Compute",
+   "value": "NVIDIA Jetson Orin Nano Super module",
+   "unit": null,
+   "conditions": "Bumi EDU Pro variant only; base Bumi Pro has no such module",
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -205,7 +237,7 @@
    "title": "Bumi Consumer Humanoid Robot",
    "publisher": "Noetix Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -213,7 +245,7 @@
    "title": "NOETIX Bumi humanoid robot, 21 DOF on RBTX",
    "publisher": "igus SE & Co. KG (RBTX)",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [],

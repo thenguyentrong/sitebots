@@ -8,8 +8,9 @@ import { catalogueRows, pageIdentity } from '@/lib/market/tiles';
 import { germanyBuyingRoutes } from '@/lib/purchasing';
 import type { AvailabilityCurrent, PriceCurrent, RobotCard } from '@/lib/spec/types';
 import { coerceRows } from './coerce';
+import { COMPARE_LIMIT } from '@/lib/compare/limit';
 
-export const COMPARE_MAX = 4;
+export const COMPARE_MAX = COMPARE_LIMIT;
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 

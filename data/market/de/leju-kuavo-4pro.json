@@ -74,6 +74,54 @@
    "unit": null,
    "conditions": "6 DoF, 10 movable joints",
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": "standard edition",
+   "sourceId": "s4"
+  },
+  {
+   "key": "battery",
+   "label": "Battery",
+   "value": "60 V, 6 Ah, at least 500 cycles",
+   "unit": null,
+   "conditions": "standard edition",
+   "sourceId": "s4"
+  },
+  {
+   "key": "runtime_h",
+   "label": "Runtime",
+   "value": 1,
+   "unit": "h",
+   "conditions": "walking endurance, standard edition",
+   "sourceId": "s4"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 1.5,
+   "unit": "h",
+   "conditions": "at most; standard edition",
+   "sourceId": "s4"
+  },
+  {
+   "key": "compute",
+   "label": "Compute",
+   "value": "Lower unit: Mofang i9-13900; upper unit: NVIDIA Orin NX",
+   "unit": null,
+   "conditions": "standard edition",
+   "sourceId": "s4"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "Gemini 335L depth camera, Livox Mid-360 lidar, IMU, 6-microphone array",
+   "unit": null,
+   "conditions": "standard edition",
+   "sourceId": "s4"
   }
  ],
  "capabilities": {
@@ -89,16 +137,19 @@
   "handsIncluded": null,
   "armPayloadKg": null,
   "carryPayloadKg": null,
-  "runtimeH": null,
+  "runtimeH": 1,
   "ipRating": null,
   "sdk": null,
   "sourceIds": [
-   "s1"
+   "s1",
+   "s4"
   ],
   "notes": [
    "Specs from the Chinese-language spec graphic on the maker page.",
    "Joint count and hands depend on configuration."
-  ]
+  ],
+  "swappable_battery": true,
+  "lidar": true
  },
  "images": [
   {
@@ -178,7 +229,7 @@
    "title": "KUAVO MY / Kuavo 4Pro product page",
    "publisher": "Leju Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -194,11 +245,29 @@
    "title": "Prexel B.V. (DF Prexel Robotics)",
    "publisher": "Prexel B.V. (DF Prexel Robotics)",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s4",
+   "url": "https://kuavo.lejurobot.com/manual/en/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/KUAVO_4PRO%20%E6%A0%87%E5%87%86%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/",
+   "title": "Leju Robotics",
+   "publisher": "Leju Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [
   "Runtime, payload and price not published in English."
  ],
- "checkedAt": "2026-10-02"
+ "checkedAt": "2026-10-02",
+ "researchEvidence": [
+  {
+   "field": "runtime_h",
+   "value": 1,
+   "sourceId": "s4",
+   "quote": "60V1h6Ah≥500次≤1.5h",
+   "basis": "walking endurance, standard edition",
+   "checkedAt": "2026-12-15"
+  }
+ ]
 }

@@ -110,6 +110,22 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s2"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level torque control access",
+   "value": true,
+   "unit": null,
+   "conditions": "torque control via ros_control, 2 kHz",
+   "sourceId": "s1"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model",
+   "value": true,
+   "unit": null,
+   "conditions": "model on ROS wiki; URDF with mass and inertia",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -197,7 +213,7 @@
    "title": "TALOS product page",
    "publisher": "PAL Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",

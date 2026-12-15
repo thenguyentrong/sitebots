@@ -43,6 +43,10 @@ const FACT_LABEL_DE: Record<string, string> = {
   payloadArm: 'Traglast pro Arm', payloadBoth: 'Traglast, beide Arme', carry: 'Traglast am Körper', reach: 'Reichweite', runtime: 'Laufzeit',
   charging: 'Ladezeit', speed: 'Höchstgeschwindigkeit', stairs: 'Treppen', rough: 'Unebener Boden', outdoors: 'Im Freien', slope: 'Steigung',
   step: 'Stufenhöhe', ip: 'Schutzart', temperature: 'Betriebstemperatur', germany: 'Status in Deutschland', price: 'Preis', sellers: 'Händler',
+  dofTotal: 'Freiheitsgrade gesamt', dofArm: 'Freiheitsgrade pro Arm', dofLeg: 'Freiheitsgrade pro Bein', dofHand: 'Hand / Greifer',
+  torque: 'Max. Gelenkmoment', battery: 'Akku', swap: 'Wechselakku', noise: 'Lautstärke', compute: 'Rechner', tops: 'KI-Rechenleistung',
+  sensors: 'Sensoren', lidar: 'LiDAR', sdk: 'Software-Schnittstelle', ros2: 'ROS 2', lowLevel: 'Low-Level-Steuerung', sim: 'Simulationsmodell',
+  lifecycle: 'Produktstand', proof: 'Einsatznachweis', warranty: 'Garantie', ce: 'CE-Kennzeichnung',
 };
 
 export type FactSource = { url: string; label: string };
@@ -59,12 +63,19 @@ export const FACT_ROWS = [
   { key: 'weight', label: 'Weight', core: true },
   { key: 'arms', label: 'Arms', core: true },
   { key: 'hands', label: 'Hands', core: true },
+  { key: 'dofTotal', label: 'Degrees of freedom, total', core: false },
+  { key: 'dofArm', label: 'Degrees of freedom per arm', core: false },
+  { key: 'dofLeg', label: 'Degrees of freedom per leg', core: false },
+  { key: 'dofHand', label: 'Hand or gripper', core: false },
   { key: 'payloadArm', label: 'Payload per arm', core: true },
   { key: 'payloadBoth', label: 'Payload, both arms', core: false },
   { key: 'carry', label: 'Carry on body', core: true },
   { key: 'reach', label: 'Reach', core: false },
+  { key: 'torque', label: 'Max joint torque', core: false },
   { key: 'runtime', label: 'Runtime', core: true },
   { key: 'charging', label: 'Charging time', core: false },
+  { key: 'battery', label: 'Battery', core: false },
+  { key: 'swap', label: 'Swappable battery', core: false },
   { key: 'speed', label: 'Max speed', core: true },
   { key: 'stairs', label: 'Stairs', core: true },
   { key: 'rough', label: 'Rough ground', core: true },
@@ -73,9 +84,22 @@ export const FACT_ROWS = [
   { key: 'step', label: 'Step', core: false },
   { key: 'ip', label: 'IP rating', core: true },
   { key: 'temperature', label: 'Operating temperature', core: false },
+  { key: 'noise', label: 'Noise', core: false },
+  { key: 'compute', label: 'Computer', core: false },
+  { key: 'tops', label: 'AI compute', core: false },
+  { key: 'sensors', label: 'Sensors', core: false },
+  { key: 'lidar', label: 'Lidar', core: false },
+  { key: 'sdk', label: 'Software interface', core: false },
+  { key: 'ros2', label: 'ROS 2', core: false },
+  { key: 'lowLevel', label: 'Low-level control', core: false },
+  { key: 'sim', label: 'Simulation model', core: false },
+  { key: 'lifecycle', label: 'Product stage', core: false },
+  { key: 'proof', label: 'Proof of real work', core: false },
   { key: 'germany', label: 'Germany status', core: true },
   { key: 'price', label: 'Price', core: true },
   { key: 'sellers', label: 'Sellers', core: true },
+  { key: 'warranty', label: 'Warranty', core: false },
+  { key: 'ce', label: 'CE marking', core: false },
 ] as const;
 
 export type FactKey = (typeof FACT_ROWS)[number]['key'];
@@ -126,7 +150,18 @@ const MEASURES = {
   speed: { unit: 'm/s', decimals: 2, from: { 'km/h': (value) => value / 3.6 } },
   slope: { unit: '°', decimals: 1, from: { '%': (value) => (Math.atan(value / 100) * 180) / Math.PI } },
   temperature: { unit: '°C', decimals: 0, from: {} },
+  nm: { unit: 'Nm', decimals: 0, from: {} },
+  wh: { unit: 'Wh', decimals: 0, from: { kWh: (value) => value * 1000 } },
+  tops: { unit: 'TOPS', decimals: 0, from: {} },
+  db: { unit: 'dB', decimals: 0, from: { 'dB(A)': (value) => value, dBA: (value) => value } },
 } satisfies Record<string, Measure>;
+
+const EVIDENCE_ORDER = ['deployment', 'pilot', 'demo', 'claim'] as const;
+/** The furthest a robot has gone in real work, as the record's evidence shows it; a German place wins a tie. */
+export function bestEvidence(robot: Pick<MarketRobot, 'evidence'>) {
+  return [...robot.evidence].sort((a, b) => EVIDENCE_ORDER.indexOf(a.stage) - EVIDENCE_ORDER.indexOf(b.stage)
+    || Number(/germany|deutschland/i.test(b.where ?? '')) - Number(/germany|deutschland/i.test(a.where ?? '')))[0] ?? null;
+}
 
 const withUnit = (text: string, unit: string) => (unit === '°' || unit === '%' ? text + unit : text + ' ' + unit);
 const cleanUnit = (unit: string | null) => (unit === 'deg' ? '°' : unit === 'C' ? '°C' : unit?.trim() || null);
@@ -191,9 +226,35 @@ export function marketFacts(robot: MarketRobot, lang: Lang = 'en'): Facts {
   const stairsText = typeof stairsSpec?.value === 'string' ? stairsSpec.value : null;
   const prices = g.priceEur ?? g.priceOther;
   const sellers = [...new Set(g.sellers.map((seller) => seller.name))];
+  const batteryWh = spec('battery_wh');
+  const warrantyMonths = spec('warranty_months');
+  const best = bestEvidence(robot);
+  const ce = spec('ce_marking');
 
   return {
     ...MISSING,
+    dofTotal: plain(spec('dof_total')),
+    dofArm: plain(spec('dof_per_arm')),
+    dofLeg: plain(first(spec('dof_per_leg'), spec('legs_dof'))),
+    dofHand: plain(first(spec('dof_per_hand'), spec('end_effectors'), spec('hands'), spec('hand'))),
+    torque: measured(first(spec('peak_torque_nm'), spec('peak_joint_torque_nm'), spec('max_joint_torque_nm'), spec('actuator_peak_torque_nm')), MEASURES.nm),
+    battery: batteryWh?.value != null ? measured(batteryWh, MEASURES.wh) : plain(first(spec('battery'), spec('battery_ah'))),
+    swap: plain(spec('swappable_battery')),
+    noise: measured(spec('noise_db'), MEASURES.db),
+    compute: plain(spec('compute')),
+    tops: measured(spec('compute_tops'), MEASURES.tops),
+    sensors: plain(first(spec('sensors'), spec('perception'))),
+    lidar: plain(spec('lidar')),
+    sdk: plain(first(spec('sdk'), capability('sdk'))),
+    ros2: plain(spec('ros2')),
+    lowLevel: plain(spec('low_level_api')),
+    sim: plain(first(spec('simulation_model'), spec('simulation_assets'), spec('digital_twin'))),
+    lifecycle: [fact(lifecycleLabel(robot.lifecycle, lang))],
+    proof: best ? [fact(words.stage[best.stage], joinNotes(best.task, best.where, best.date), marketSourceIn(source(best.sourceId)))] : [],
+    warranty: typeof warrantyMonths?.value === 'number'
+      ? [fact(number(warrantyMonths.value, 0, lang) + (lang === 'de' ? ' Monate' : ' months'), warrantyMonths.conditions, marketSourceIn(warrantyMonths.source))]
+      : plain(spec('warranty')),
+    ce: ce?.value != null ? plain(ce) : plain(spec('certifications')),
     type: [fact(words.type[robot.robotType])],
     maker: [fact(robot.maker, robot.makerCountry)],
     job: robot.robotType === 'specialised' ? [fact(robot.specialisedFor.map((job) => jobLabel(job, lang)).join(', '))] : [NOT_APPLICABLE],
@@ -201,7 +262,7 @@ export function marketFacts(robot: MarketRobot, lang: Lang = 'en'): Facts {
     height: measured(first(spec('height_m'), spec('height_mm')), MEASURES.m, true, 'Height'),
     weight: measured(first(spec('weight_kg'), spec('weight_lb')), MEASURES.kg),
     arms: [fact(c.arms ? String(c.arms) : words.none)],
-    hands: [fact(t.hands[c.hands] + (c.hands !== 'none' && c.handsIncluded === false ? ', ' + t.notIncluded : ''))],
+    hands: [fact(t.hands[c.hands] + (c.hands !== 'none' && c.hands !== 'optional' && c.handsIncluded === false ? ', ' + t.notIncluded : ''))],
     payloadArm: c.arms === 0 ? [NOT_APPLICABLE] : armPayload ? measured(armPayload, MEASURES.kg) : measured(looseOnArm, MEASURES.kg, false, '', looseOnArm?.conditions ? null : t.armOrTotal),
     payloadBoth: c.arms < 2 ? [NOT_APPLICABLE] : measured(spec('both_arms_payload_kg'), MEASURES.kg),
     carry: carryPayload ? measured(carryPayload, MEASURES.kg) : measured(looseOnBody, MEASURES.kg),
@@ -279,6 +340,15 @@ export function catalogueFacts(card: RobotCard, prices: PriceCurrent[], availabi
     step: step ? [fact(stepInCm ?? formatSpec('step_height_m', step, lang), step.note, catalogueSource(step, lang))] : [],
     ip: value('ip_rating'),
     temperature: value('operating_temp_c'),
+    dofTotal: value('dof_total'),
+    battery: specs.battery_wh ? value('battery_wh') : value('battery_pack'),
+    noise: value('noise_db'),
+    compute: value('compute_module'),
+    tops: value('compute_tops'),
+    sensors: value('cameras'),
+    lidar: value('has_lidar'),
+    lifecycle: card.status && statusLabel(card.status, lang) ? [fact(statusLabel(card.status, lang))] : [],
+    ce: value('certifications'),
     germany: local ? [fact(availabilityLabel(local.status, lang), local.region === 'EU' ? t.euListing : null, { url: local.source_url, label: t.reported + ' · ' + host(local.source_url) })]
       : routes.length ? [fact(t.sellerFound, t.stockOpen)] : [],
     price: offer ? [fact(formatMoney(Number(offer.amount), offer.currency, lang) + (offer.includes_vat === false ? ' ' + MARKET_TEXT[lang].net : ''), offer.region + ', ' + (priceTierLabel(offer.tier, lang) ?? t.tier(offer.tier)), { url: offer.source_url, label: (offer.tier === 1 ? t.maker : t.reported) + ' · ' + host(offer.source_url) })] : [],

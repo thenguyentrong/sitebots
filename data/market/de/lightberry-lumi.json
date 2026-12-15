@@ -85,6 +85,54 @@
    "conditions": "baseline for the first 100 Founder Edition units, then usage tiers",
    "sourceId": "s2",
    "quote": "$20,000 annual baseline cost"
+  },
+  {
+   "key": "dof_per_arm",
+   "label": "DOF per arm",
+   "value": 7,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DOF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DOF per hand",
+   "value": 1,
+   "unit": null,
+   "conditions": "gripper, 1 DoF each",
+   "sourceId": "s4"
+  },
+  {
+   "key": "waist_dof",
+   "label": "Torso DOF",
+   "value": 3,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 421,
+   "unit": "Wh",
+   "conditions": null,
+   "sourceId": "s4"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "Stereo camera 1920 × 1200 per eye at 30 FPS, 2 IMUs (pelvis, chest), 8-microphone array",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s4"
   }
  ],
  "capabilities": {
@@ -182,7 +230,7 @@
    "title": "Meet Lumi",
    "publisher": "Lightberry",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-18"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -199,6 +247,14 @@
    "publisher": "Humanoids Daily",
    "kind": "press",
    "checkedAt": "2026-11-18"
+  },
+  {
+   "id": "s4",
+   "url": "https://lightberry.com/docs/hardware",
+   "title": "Lightberry",
+   "publisher": "Lightberry",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

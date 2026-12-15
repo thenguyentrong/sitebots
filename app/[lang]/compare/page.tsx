@@ -42,6 +42,7 @@ export default async function ComparePage({ params, searchParams }: { params: Pa
         <div className="mt-6 flex flex-wrap items-end gap-3">
           <CompareSearch selected={columns.map(({ id, name }) => ({ id, name }))} max={COMPARE_MAX} />
           <Link href="/robots" className={ui.btnSecondary}>{t.browse}</Link>
+          <Link href="/compare/bipeds" className={ui.btn}>{t.allBipeds}</Link>
         </div>
       </header>
 

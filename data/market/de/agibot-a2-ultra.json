@@ -216,6 +216,54 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s9"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s5"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak knee torque",
+   "value": 270,
+   "unit": "N·m",
+   "conditions": "peak knee torque",
+   "sourceId": "s5"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "LiDAR x1, fisheye camera x2, RGB-D camera x2, RGB camera x1",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s11"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "3D LiDAR equipped",
+   "sourceId": "s5"
+  },
+  {
+   "key": "ip_rating",
+   "label": "IP rating",
+   "value": "IP5X",
+   "unit": null,
+   "conditions": "joint module only",
+   "sourceId": "s11"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 12,
+   "unit": "months",
+   "conditions": "one-year warranty",
+   "sourceId": "s3"
   }
  ],
  "capabilities": {
@@ -232,13 +280,14 @@
   "armPayloadKg": 2,
   "carryPayloadKg": null,
   "runtimeH": 1.5,
-  "ipRating": null,
+  "ipRating": "IP5X",
   "sdk": null,
   "sourceIds": [
    "s1",
    "s5",
    "s6",
-   "s3"
+   "s3",
+   "s11"
   ],
   "notes": [
    "Built for reception, guiding and performances; about 2 kg arm load limits handling work.",
@@ -346,7 +395,7 @@
    "title": "AGIBOT A2 Ultra (store)",
    "publisher": "AGIBOT",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s4",
@@ -362,7 +411,7 @@
    "title": "AGIBOT A2 Ultra product page",
    "publisher": "AGIBOT",
    "kind": "manufacturer",
-   "checkedAt": "2026-10-02"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s6",
@@ -403,6 +452,14 @@
    "publisher": "Bipedal GmbH",
    "kind": "seller",
    "checkedAt": "2026-11-06"
+  },
+  {
+   "id": "s11",
+   "url": "https://store.agibot.com/products/a2-lite",
+   "title": "AGIBOT Store",
+   "publisher": "AGIBOT Store",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [],
@@ -415,6 +472,14 @@
    "quote": "Ensure the robot is used in a flat environment, avoiding excessively high or low temperatures, humid environments, steep slopes, ground with large elevation differences, fragile surfaces, and areas prone to vibration.",
    "basis": "maker store FAQ for A2 Ultra: flat environment only, no steep slopes or large elevation differences; spec: max obstacle 20 mm, max gradient 8%",
    "checkedAt": "2026-10-21"
+  },
+  {
+   "field": "ip_rating",
+   "value": "IP5X",
+   "sourceId": "s11",
+   "quote": "IP Rating Joint Module: IP5X",
+   "basis": "joint module only",
+   "checkedAt": "2026-12-15"
   }
  ]
 }

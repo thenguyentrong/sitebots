@@ -185,6 +185,46 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 700,
+   "unit": "TOPS",
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "max_speed_ms",
+   "label": "Max everyday speed",
+   "value": 1.8,
+   "unit": "m/s",
+   "conditions": "up to, everyday use",
+   "sourceId": "s5"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak knee torque",
+   "value": 320,
+   "unit": "Nm",
+   "conditions": "knee joints, peak",
+   "sourceId": "s5"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 2,
+   "unit": "h",
+   "conditions": "no more than",
+   "sourceId": "s5"
   }
  ],
  "capabilities": {
@@ -211,7 +251,9 @@
   "notes": [
    "AGIBOT says application skills require secondary development and project validation.",
    "Outdoor RTK positioning is listed; no IP rating published."
-  ]
+  ],
+  "lidar": true,
+  "ros2": true
  },
  "images": [
   {
@@ -282,7 +324,7 @@
    "title": "AGIBOT A3 Ultra (store, specifications and FAQ)",
    "publisher": "AGIBOT",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -314,7 +356,7 @@
    "title": "AGIBOT A3 Ultra Humanoid Robot (Generation Robots)",
    "publisher": "Generation Robots",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s6",

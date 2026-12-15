@@ -63,10 +63,10 @@
   {
    "key": "dof_total",
    "label": "DOF",
-   "value": 34,
+   "value": 31,
    "unit": null,
-   "conditions": "RBTX listing",
-   "sourceId": "s1"
+   "conditions": "active DoF as stated by the maker",
+   "sourceId": "s4"
   },
   {
    "key": "arm_payload_kg",
@@ -99,6 +99,22 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s2"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": "ROS2 Humble for the simulation and example project",
+   "sourceId": "s2"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model published",
+   "value": true,
+   "unit": null,
+   "conditions": "robot URDF, MJCF and meshes in the training repository",
+   "sourceId": "s5"
   }
  ],
  "capabilities": {
@@ -169,7 +185,7 @@
    "title": "AgiBot X1 software repository",
    "publisher": "AGIBOT",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",
@@ -178,6 +194,22 @@
    "publisher": "roboticscenter.ai",
    "kind": "other",
    "checkedAt": "2026-11-19"
+  },
+  {
+   "id": "s4",
+   "url": "https://www.zhiyuan-robot.com/products/X1",
+   "title": "AgiBot",
+   "publisher": "AgiBot",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s5",
+   "url": "https://github.com/AgibotTech/agibot_x1_train",
+   "title": "AgiBot",
+   "publisher": "AgiBot",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

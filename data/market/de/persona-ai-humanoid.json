@@ -50,6 +50,70 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s2"
+  },
+  {
+   "key": "height_m",
+   "label": "Height",
+   "value": 173,
+   "unit": "cm",
+   "conditions": "target",
+   "sourceId": "s2"
+  },
+  {
+   "key": "weight_kg",
+   "label": "Weight",
+   "value": 95,
+   "unit": "kg",
+   "conditions": "target",
+   "sourceId": "s2"
+  },
+  {
+   "key": "payload_kg",
+   "label": "Payload",
+   "value": 30,
+   "unit": "kg",
+   "conditions": "target; not stated per arm or both",
+   "sourceId": "s2"
+  },
+  {
+   "key": "reach_m",
+   "label": "Reach",
+   "value": 1,
+   "unit": "m",
+   "conditions": "target",
+   "sourceId": "s2"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 3,
+   "unit": "kWh",
+   "conditions": "swappable pack, target",
+   "sourceId": "s2"
+  },
+  {
+   "key": "operating_temp_c",
+   "label": "Operating temperature",
+   "value": "-20 to 55",
+   "unit": null,
+   "conditions": "operating limits; storage -30 °C",
+   "sourceId": "s2"
+  },
+  {
+   "key": "compute",
+   "label": "Compute",
+   "value": "NVIDIA Jetson Thor",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DOF per hand",
+   "value": "20 (16 motor-driven, 4 passive)",
+   "unit": null,
+   "conditions": "PDH01 hand, being built",
+   "sourceId": "s2"
   }
  ],
  "capabilities": {
@@ -76,7 +140,9 @@
    "All capabilities are design targets; no specifications published.",
    "Planned role modules: welder, fabricator, assembler, miner, inspector.",
    "Persona calls its robots bipedal and says they are designed to work outdoors; no IP rating published."
-  ]
+  ],
+  "cap:runtimeH": 4,
+  "cap:ipRating": "IP65"
  },
  "images": [
   {
@@ -148,7 +214,7 @@
    "title": "Persona humanoid",
    "publisher": "Persona AI",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",
@@ -156,7 +222,7 @@
    "title": "Lease a Humanoid",
    "publisher": "Persona AI",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

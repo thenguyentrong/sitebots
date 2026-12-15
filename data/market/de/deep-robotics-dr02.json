@@ -110,6 +110,78 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s3"
+  },
+  {
+   "key": "weight_kg",
+   "label": "Weight (with battery)",
+   "value": 68,
+   "unit": "kg",
+   "conditions": "approx.",
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_total",
+   "label": "Total DoF",
+   "value": 21,
+   "unit": null,
+   "conditions": "active DoF, hands not counted",
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 4,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "runtime_h",
+   "label": "Runtime",
+   "value": 3,
+   "unit": "h",
+   "conditions": "approx., unloaded; loaded approx. 2.5 h",
+   "sourceId": "s1"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 2.5,
+   "unit": "h",
+   "conditions": "approx.",
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 275,
+   "unit": "TOPS",
+   "conditions": "standard; up to 2070 TOPS optional",
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level control open",
+   "value": true,
+   "unit": null,
+   "conditions": "education and research use",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -125,7 +197,7 @@
   "handsIncluded": null,
   "armPayloadKg": null,
   "carryPayloadKg": 20,
-  "runtimeH": null,
+  "runtimeH": 3,
   "ipRating": "IP66",
   "sdk": null,
   "sourceIds": [
@@ -155,7 +227,7 @@
    "title": "DR02 product page",
    "publisher": "DEEP Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-10-02"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -187,5 +259,15 @@
   "Whether DEEP plans EU sales of the DR02.",
   "Lifecycle: launched October 2025, but no sales channel or delivery found and DEEP's purchase form does not list it; marked prototype until deliveries are documented."
  ],
- "checkedAt": "2026-10-02"
+ "checkedAt": "2026-10-02",
+ "researchEvidence": [
+  {
+   "field": "runtime_h",
+   "value": 3,
+   "sourceId": "s1",
+   "quote": "Unloaded runtime approx.3h",
+   "basis": "approx., unloaded; loaded approx. 2.5 h",
+   "checkedAt": "2026-12-15"
+  }
+ ]
 }

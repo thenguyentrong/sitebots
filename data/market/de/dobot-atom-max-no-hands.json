@@ -170,6 +170,54 @@
    "unit": null,
    "conditions": "without hands (RBTX spec table; its headline still says 41 DoF)",
    "sourceId": "s2"
+  },
+  {
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 7,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s3"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 1,
+   "unit": "h",
+   "conditions": "stated as approx.",
+   "sourceId": "s3"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "seller lists a swappable battery system",
+   "sourceId": "s3"
+  },
+  {
+   "key": "compute",
+   "label": "Compute",
+   "value": "Intel i5 & i9, 1500 TOPS AI module, GPU with 16 GB GDDR6",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s3"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 1500,
+   "unit": "TOPS",
+   "conditions": "AI module as printed by seller",
+   "sourceId": "s3"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "3D LiDAR on the head",
+   "sourceId": "s3"
   }
  ],
  "capabilities": {
@@ -290,7 +338,7 @@
    "title": "Dobot Atom Max Version",
    "publisher": "Terra Robotics",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s4",

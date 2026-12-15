@@ -38,17 +38,17 @@
   {
    "key": "weight_kg",
    "label": "Weight",
-   "value": 80,
-   "unit": "kg",
-   "conditions": null,
+   "value": 195,
+   "unit": "lb",
+   "conditions": "stated in lbs on the Phantom MKII page",
    "sourceId": "s1"
   },
   {
    "key": "payload_kg",
    "label": "Payload capacity",
-   "value": "40 kg (one layout of the page shows 20 kg)",
-   "unit": null,
-   "conditions": "conflicting values on the product page",
+   "value": 90,
+   "unit": "kg",
+   "conditions": "stated as 200 lbs / 90 kg",
    "sourceId": "s1"
   },
   {
@@ -74,6 +74,30 @@
    "unit": "Nm",
    "conditions": "legs >160 Nm, shoulder 119 Nm, wrist 20 Nm",
    "sourceId": "s1"
+  },
+  {
+   "key": "ip_rating",
+   "label": "IP rating",
+   "value": "IP67",
+   "unit": null,
+   "conditions": "stated for Phantom MKII",
+   "sourceId": "s1"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 3000,
+   "unit": "Wh",
+   "conditions": "stated as 3 kWh",
+   "sourceId": "s1"
+  },
+  {
+   "key": "runtime_h",
+   "label": "Runtime",
+   "value": 6,
+   "unit": "h",
+   "conditions": "stated as 4-6 hrs; upper value",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -83,14 +107,14 @@
   "levelFloors": true,
   "roughGround": null,
   "stairs": null,
-  "outdoor": null,
+  "outdoor": true,
   "arms": 2,
   "hands": "dexterous",
   "handsIncluded": true,
   "armPayloadKg": null,
   "carryPayloadKg": null,
-  "runtimeH": null,
-  "ipRating": null,
+  "runtimeH": 6,
+  "ipRating": "IP67",
   "sdk": null,
   "sourceIds": [
    "s1"
@@ -137,7 +161,7 @@
    "title": "Phantom product page",
    "publisher": "Foundation Future Industries",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -169,5 +193,31 @@
   "Hand design and runtime are not published.",
   "Does Foundation sell or lease outside the US?"
  ],
- "checkedAt": "2026-10-02"
+ "checkedAt": "2026-10-02",
+ "researchEvidence": [
+  {
+   "field": "ip_rating",
+   "value": "IP67",
+   "sourceId": "s1",
+   "quote": "Weatherproof IP67",
+   "basis": "stated for Phantom MKII",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "field": "outdoor",
+   "value": true,
+   "sourceId": "s1",
+   "quote": "Rain, dust, heat, snow.",
+   "basis": "page says rain, dust, heat, snow",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "field": "runtime_h",
+   "value": 6,
+   "sourceId": "s1",
+   "quote": "4-6",
+   "basis": "stated as 4-6 hrs; upper value",
+   "checkedAt": "2026-12-15"
+  }
+ ]
 }

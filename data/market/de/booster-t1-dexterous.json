@@ -138,6 +138,94 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": "T1 platform",
+   "sourceId": "s4"
+  },
+  {
+   "key": "max_speed_ms",
+   "label": "Walking speed",
+   "value": 1,
+   "unit": "m/s",
+   "conditions": "walking speed, T1 spec table",
+   "sourceId": "s5"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 2,
+   "unit": "h",
+   "conditions": "stated as up to 2 h (≤2h)",
+   "sourceId": "s5"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 200,
+   "unit": "TOPS",
+   "conditions": "Jetson AGX Orin",
+   "sourceId": "s5"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "slide-in battery pack",
+   "sourceId": "s6"
+  },
+  {
+   "key": "operating_temp_c",
+   "label": "Operating temperature",
+   "value": "-10 to 45",
+   "unit": "°C",
+   "conditions": null,
+   "sourceId": "s5"
+  },
+  {
+   "key": "noise_db",
+   "label": "Walking noise",
+   "value": 70,
+   "unit": "dB",
+   "conditions": "stated as at most 70 dB while walking",
+   "sourceId": "s5"
+  },
+  {
+   "key": "ce_marking",
+   "label": "CE marking",
+   "value": true,
+   "unit": null,
+   "conditions": "listed as CE/FCC certification",
+   "sourceId": "s5"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": "seller text for T1 Standard",
+   "sourceId": "s7"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level control open",
+   "value": true,
+   "unit": null,
+   "conditions": "seller text for T1 Standard",
+   "sourceId": "s7"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model",
+   "value": true,
+   "unit": null,
+   "conditions": "seller text: compatible with Isaac Sim",
+   "sourceId": "s7"
   }
  ],
  "capabilities": {
@@ -213,7 +301,31 @@
    "title": "Booster Robotics",
    "publisher": "Booster Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s5",
+   "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/",
+   "title": "Booster Robotics",
+   "publisher": "Booster Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s6",
+   "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/",
+   "title": "Booster Robotics",
+   "publisher": "Booster Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s7",
+   "url": "https://www.bipedal.de/Booster-Robotics-T1-Standard-Intel-i7-200-TOPS",
+   "title": "Bipedal GmbH",
+   "publisher": "Bipedal GmbH",
+   "kind": "seller",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

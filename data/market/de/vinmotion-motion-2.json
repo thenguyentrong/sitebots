@@ -124,6 +124,70 @@
    "conditions": null,
    "sourceId": "s1",
    "quote": "Hardware warranty12 months12 months12 months"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak knee torque",
+   "value": 330,
+   "unit": "N·m",
+   "conditions": "knee, peak; all three models",
+   "sourceId": "s1"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 921.6,
+   "unit": "Wh",
+   "conditions": "calculated: 48 V x 9.6 Ah x 2 packs, all printed; page does not print Wh",
+   "sourceId": "s1"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "hot-swappable",
+   "sourceId": "s1"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": "100-300 TOPS (Basic, Advanced); >500 TOPS (Ultra)",
+   "unit": "TOPS",
+   "conditions": "AI module, by model",
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "3D LiDAR, all models",
+   "sourceId": "s1"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": "Advanced and Ultra only; Basic is limited",
+   "sourceId": "s1"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level API",
+   "value": true,
+   "unit": null,
+   "conditions": "Advanced and Ultra only",
+   "sourceId": "s1"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 12,
+   "unit": "months",
+   "conditions": "hardware warranty",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -227,7 +291,7 @@
    "title": "Motion 2 Tech Specification",
    "publisher": "VinMotion",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-18"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",

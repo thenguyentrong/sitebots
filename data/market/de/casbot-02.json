@@ -156,6 +156,54 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s2"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 480,
+   "unit": "Wh",
+   "conditions": "48 V x 10 Ah, both printed in the maker table",
+   "sourceId": "s1"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "removable battery",
+   "sourceId": "s2"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 275,
+   "unit": "TOPS",
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "EDU edition only; the maker table shows none on the standard edition",
+   "sourceId": "s2"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 6,
+   "unit": "months",
+   "conditions": null,
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -260,7 +308,7 @@
    "title": "CASBOT 02 product page and spec table",
    "publisher": "CASBOT (Beijing Zhongke Huiling Robot Technology)",
    "kind": "manufacturer",
-   "checkedAt": "2026-10-02"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -268,7 +316,7 @@
    "title": "CASBOT 02 | Humanoider Roboter | 37 DOF on RBTX",
    "publisher": "igus SE & Co. KG (RBTX)",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s3",

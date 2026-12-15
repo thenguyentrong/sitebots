@@ -137,6 +137,38 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": "Z1 column",
+   "sourceId": "s6"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DoF per hand",
+   "value": 11,
+   "unit": null,
+   "conditions": "optional WeiKuan dexterous hand",
+   "sourceId": "s6"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "quick-release smart battery",
+   "sourceId": "s6"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": true,
+   "unit": null,
+   "conditions": "3D LiDAR in the sensor configuration",
+   "sourceId": "s6"
   }
  ],
  "capabilities": {
@@ -276,6 +308,14 @@
    "publisher": "Wellbots",
    "kind": "seller",
    "checkedAt": "2026-11-19"
+  },
+  {
+   "id": "s6",
+   "url": "https://www.magiclabglobal.com/products/magicbot-z1/",
+   "title": "MagicLab",
+   "publisher": "MagicLab",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

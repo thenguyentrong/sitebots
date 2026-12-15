@@ -170,6 +170,38 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DOF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak joint torque",
+   "value": 360,
+   "unit": "N·m",
+   "conditions": "leg joint; arm joint 120 N.m",
+   "sourceId": "s1"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 12,
+   "unit": "months",
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model published",
+   "value": true,
+   "unit": null,
+   "conditions": "h2 listed in unitree_mujoco",
+   "sourceId": "s9"
   }
  ],
  "capabilities": {
@@ -261,7 +293,7 @@
    "title": "Unitree H2 Plus product page and parameters",
    "publisher": "Unitree Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -318,6 +350,14 @@
    "publisher": "reichelt elektronik GmbH",
    "kind": "seller",
    "checkedAt": "2026-10-20"
+  },
+  {
+   "id": "s9",
+   "url": "https://github.com/unitreerobotics/unitree_mujoco",
+   "title": "Unitree Robotics",
+   "publisher": "Unitree Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "researchEvidence": [

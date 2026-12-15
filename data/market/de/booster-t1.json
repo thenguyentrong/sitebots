@@ -152,6 +152,94 @@
    "unit": "kg",
    "conditions": "per arm maximum (approximate); arm-extension posture dependent; seller manual explicitly labels Standard 23-DoF model with 4-DoF arms",
    "sourceId": "s5"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s6"
+  },
+  {
+   "key": "max_speed_ms",
+   "label": "Walking speed",
+   "value": 1,
+   "unit": "m/s",
+   "conditions": "walking speed, T1 spec table",
+   "sourceId": "s7"
+  },
+  {
+   "key": "charging_time_h",
+   "label": "Charging time",
+   "value": 2,
+   "unit": "h",
+   "conditions": "stated as up to 2 h (≤2h)",
+   "sourceId": "s7"
+  },
+  {
+   "key": "compute_tops",
+   "label": "AI compute",
+   "value": 200,
+   "unit": "TOPS",
+   "conditions": "Jetson AGX Orin",
+   "sourceId": "s7"
+  },
+  {
+   "key": "swappable_battery",
+   "label": "Swappable battery",
+   "value": true,
+   "unit": null,
+   "conditions": "slide-in battery pack",
+   "sourceId": "s8"
+  },
+  {
+   "key": "operating_temp_c",
+   "label": "Operating temperature",
+   "value": "-10 to 45",
+   "unit": "°C",
+   "conditions": null,
+   "sourceId": "s7"
+  },
+  {
+   "key": "noise_db",
+   "label": "Walking noise",
+   "value": 70,
+   "unit": "dB",
+   "conditions": "stated as at most 70 dB while walking",
+   "sourceId": "s7"
+  },
+  {
+   "key": "ce_marking",
+   "label": "CE marking",
+   "value": true,
+   "unit": null,
+   "conditions": "listed as CE/FCC certification",
+   "sourceId": "s7"
+  },
+  {
+   "key": "ros2",
+   "label": "ROS 2 support",
+   "value": true,
+   "unit": null,
+   "conditions": "seller text for T1 Standard",
+   "sourceId": "s3"
+  },
+  {
+   "key": "low_level_api",
+   "label": "Low-level control open",
+   "value": true,
+   "unit": null,
+   "conditions": "seller text for T1 Standard",
+   "sourceId": "s3"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model",
+   "value": true,
+   "unit": null,
+   "conditions": "seller text: compatible with Isaac Sim",
+   "sourceId": "s3"
   }
  ],
  "capabilities": {
@@ -232,7 +320,7 @@
    "title": "Booster Robotics T1 Standard Intel i7 200 TOPS",
    "publisher": "Bipedal GmbH",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s4",
@@ -256,7 +344,23 @@
    "title": "Overview | Booster Studio Docs",
    "publisher": "Booster Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s7",
+   "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/",
+   "title": "Booster Robotics",
+   "publisher": "Booster Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
+  },
+  {
+   "id": "s8",
+   "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/",
+   "title": "Booster Robotics",
+   "publisher": "Booster Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

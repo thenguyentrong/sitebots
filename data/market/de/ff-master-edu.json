@@ -127,6 +127,30 @@
    "unit": null,
    "conditions": null,
    "sourceId": "s1"
+  },
+  {
+   "key": "max_step_cm",
+   "label": "Stair step height",
+   "value": 10,
+   "unit": "cm",
+   "conditions": "Edu column of the spec table",
+   "sourceId": "s6"
+  },
+  {
+   "key": "max_slope_deg",
+   "label": "Slope walking",
+   "value": 15,
+   "unit": "deg",
+   "conditions": "up to; Edu column",
+   "sourceId": "s6"
+  },
+  {
+   "key": "lidar",
+   "label": "LiDAR",
+   "value": false,
+   "unit": null,
+   "conditions": "shop spec lists LiDAR as NA",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -209,7 +233,7 @@
    "title": "FF Master product page (Master Edu spec table)",
    "publisher": "Faraday Future",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -242,6 +266,14 @@
    "publisher": "Roboter Deutschland (Robots International)",
    "kind": "seller",
    "checkedAt": "2026-11-06"
+  },
+  {
+   "id": "s6",
+   "url": "https://robotics.ff.com/us/ff-master/",
+   "title": "Faraday Future",
+   "publisher": "Faraday Future",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

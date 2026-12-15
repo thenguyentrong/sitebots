@@ -114,6 +114,30 @@
    "conditions": null,
    "sourceId": "s1",
    "quote": "臂展长度 1.5m"
+  },
+  {
+   "key": "dof_per_hand",
+   "label": "DoF per hand",
+   "value": 6,
+   "unit": null,
+   "conditions": "OYMotion dexterous hand",
+   "sourceId": "s1"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "Head depth camera Intel RealSense D435i; attitude sensor; optional 6-axis force sensors at arm ends",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "waist_dof",
+   "label": "Waist DoF",
+   "value": 3,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -175,7 +199,7 @@
    "title": "T170A series product overview and quick start",
    "publisher": "Ti5robot",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-18"
+   "checkedAt": "2026-12-15"
   }
  ],
  "openQuestions": [

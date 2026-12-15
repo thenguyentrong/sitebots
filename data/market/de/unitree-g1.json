@@ -211,6 +211,54 @@
    "unit": null,
    "conditions": "not available on the base G1",
    "sourceId": "s1"
+  },
+  {
+   "key": "dof_per_leg",
+   "label": "DOF per leg",
+   "value": 6,
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "lidar",
+   "label": "3D LiDAR standard",
+   "value": true,
+   "unit": null,
+   "conditions": "Depth camera + 3D LiDAR",
+   "sourceId": "s1"
+  },
+  {
+   "key": "max_speed_ms",
+   "label": "Max travel speed",
+   "value": 2,
+   "unit": "m/s",
+   "conditions": "up to; seller listing text",
+   "sourceId": "s3"
+  },
+  {
+   "key": "simulation_model",
+   "label": "Simulation model published",
+   "value": true,
+   "unit": null,
+   "conditions": "G1 listed in unitree_mujoco",
+   "sourceId": "s12"
+  },
+  {
+   "key": "peak_torque_nm",
+   "label": "Peak joint torque",
+   "value": 90,
+   "unit": "N·m",
+   "conditions": "knee joint, base G1 column; largest joint motor",
+   "sourceId": "s1"
+  },
+  {
+   "key": "warranty_months",
+   "label": "Warranty",
+   "value": 8,
+   "unit": "months",
+   "conditions": "base G1 column",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -300,7 +348,7 @@
    "title": "Unitree G1 product page and parameters",
    "publisher": "Unitree Robotics",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
@@ -316,7 +364,7 @@
    "title": "Unitree G1 humanoid robot at Generation Robots",
    "publisher": "Generation Robots",
    "kind": "seller",
-   "checkedAt": "2026-11-06"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s4",
@@ -381,6 +429,14 @@
    "publisher": "QUADRUPED Robotics",
    "kind": "seller",
    "checkedAt": "2026-11-06"
+  },
+  {
+   "id": "s12",
+   "url": "https://github.com/unitreerobotics/unitree_mujoco",
+   "title": "Unitree Robotics",
+   "publisher": "Unitree Robotics",
+   "kind": "manufacturer",
+   "checkedAt": "2026-12-15"
   }
  ]
 }

@@ -114,6 +114,22 @@
    "conditions": "36 units produced; as reported in September 2026",
    "sourceId": "s2",
    "quote": "The Seoul startup reports 18 cumulative robot sales and 36 units produced"
+  },
+  {
+   "key": "sensors",
+   "label": "Sensors",
+   "value": "RGB stereo camera, depth camera, 6-axis IMU, encoders",
+   "unit": null,
+   "conditions": null,
+   "sourceId": "s1"
+  },
+  {
+   "key": "battery_wh",
+   "label": "Battery capacity",
+   "value": 816,
+   "unit": "Wh",
+   "conditions": "converted from the printed 17,000mAh at 48V (17 Ah x 48 V); the page does not print Wh",
+   "sourceId": "s1"
   }
  ],
  "capabilities": {
@@ -121,7 +137,7 @@
   "wheels": false,
   "tracks": false,
   "levelFloors": true,
-  "roughGround": null,
+  "roughGround": true,
   "stairs": true,
   "outdoor": null,
   "arms": 2,
@@ -151,6 +167,14 @@
    "quote": "Navigates complex terrains like slopes and stairs with ease.",
    "basis": "maker claim",
    "checkedAt": "2026-11-18"
+  },
+  {
+   "field": "rough_ground",
+   "value": true,
+   "sourceId": "s1",
+   "quote": "Navigates complex terrains like slopes and stairs with ease",
+   "basis": "maker text: complex terrains like slopes and stairs",
+   "checkedAt": "2026-12-15"
   }
  ],
  "images": [
@@ -247,7 +271,7 @@
    "title": "IGRIS-C",
    "publisher": "ROBROS",
    "kind": "manufacturer",
-   "checkedAt": "2026-11-18"
+   "checkedAt": "2026-12-15"
   },
   {
    "id": "s2",
