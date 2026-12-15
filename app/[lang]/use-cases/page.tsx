@@ -86,7 +86,7 @@ export default async function UseCasesPage({ params, searchParams }: { params: P
       </div>
     </header>
 
-    <div id="explore" className="card flex scroll-mt-20 flex-wrap items-center gap-3 p-2">
+    <div id="explore" className="card flex scroll-mt-28 sm:scroll-mt-20 flex-wrap items-center gap-3 p-2">
       <nav className={cn(ui.segment, 'max-w-full flex-wrap')} aria-label={t.regionNav}>
         <Link href={href({ region: '', country: '' })} className={cn(ui.segmentItem, !region && !country && ui.segmentActive)} aria-current={!region && !country ? 'page' : undefined}>{t.worldwide}</Link>
         {REGIONS.filter((r) => r.id !== 'NONE' && stats.byRegion.find((x) => x.id === r.id)?.count).map((r) => <Link key={r.id} href={href({ region: r.id, country: '' })} className={cn(ui.segmentItem, region === r.id && ui.segmentActive)} aria-current={region === r.id ? 'page' : undefined}>{regionLabel(r.id, lang)}</Link>)}
@@ -131,7 +131,7 @@ export default async function UseCasesPage({ params, searchParams }: { params: P
       </section> : null}
 
       <div className="mt-6 space-y-16">
-        {sections.map((s) => <section key={s.id} id={s.id} className="scroll-mt-20 pt-8" aria-labelledby={s.id + '-title'}>
+        {sections.map((s) => <section key={s.id} id={s.id} className="scroll-mt-28 sm:scroll-mt-20 pt-8" aria-labelledby={s.id + '-title'}>
           <header className="mb-5 grid grid-cols-1 items-end gap-4 border-t border-edge pt-8 md:grid-cols-[minmax(0,1fr)_minmax(0,18rem)]">
             <div>
               <h2 id={s.id + '-title'} className="text-2xl font-semibold tracking-tight sm:text-3xl">{s.label}</h2>

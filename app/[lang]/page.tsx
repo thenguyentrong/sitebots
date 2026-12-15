@@ -239,6 +239,14 @@ export default async function Home({ params, searchParams }: { params: Params; s
             </span>
           </Link>)}
         </div>
+        <Link href="/compare/bipeds" className="rv card group mt-4 flex flex-col gap-4 p-5 transition hover:border-edge-strong sm:flex-row sm:items-center sm:justify-between sm:p-6">
+          <span className="flex flex-col gap-1">
+            <span className="text-xs font-medium uppercase tracking-wide text-muted">{t.compareKicker}</span>
+            <span className="text-lg font-semibold tracking-tight">{t.compareTitle}</span>
+            <span className="max-w-2xl text-sm text-muted">{t.compareLead}</span>
+          </span>
+          <span className={ui.btn + ' shrink-0'}>{t.compareButton}<ArrowRight size={16} weight="bold" /></span>
+        </Link>
       </InView>
 
       <section aria-labelledby="ask-title" className="card mt-16 grid grid-cols-1 items-center gap-6 p-6 sm:p-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]">

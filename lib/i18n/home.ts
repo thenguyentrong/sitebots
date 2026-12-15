@@ -72,6 +72,10 @@ export const HOME_TEXT = bilingual({
     pricesOnRequest: 'Prices on request',
     priced: (n: string) => ` · ${n} with a published price`,
     seeThem: 'See them',
+    compareKicker: 'Compare',
+    compareTitle: 'Every two-legged humanoid in one table',
+    compareLead: 'All published specs side by side, each with its source. Give weights to what matters for your job and get a ranking you can hand to purchasing.',
+    compareButton: 'Open the comparison',
 
     askTitle: 'Which robot fits your job?',
     askLead: 'Describe the job, the site and the load. The advisor matches it against these records and shows its sources. Sign in for the free allowance, or use your own API key.',
@@ -146,6 +150,10 @@ export const HOME_TEXT = bilingual({
     pricesOnRequest: 'Preise auf Anfrage',
     priced: (n) => ` · ${n} mit veröffentlichtem Preis`,
     seeThem: 'Ansehen',
+    compareKicker: 'Vergleich',
+    compareTitle: 'Alle zweibeinigen Humanoiden in einer Tabelle',
+    compareLead: 'Alle veröffentlichten Daten nebeneinander, jeder Wert mit Quelle. Gewichten Sie, was für Ihre Aufgabe zählt, und erhalten Sie eine Nutzwertanalyse für den Einkauf.',
+    compareButton: 'Vergleich öffnen',
 
     askTitle: 'Welcher Roboter passt zu Ihrer Arbeit?',
     askLead: 'Beschreiben Sie die Arbeit, die Baustelle und die Last. Der Berater gleicht sie mit diesen Daten ab und zeigt seine Quellen. Melden Sie sich für das kostenlose Kontingent an oder nutzen Sie Ihren eigenen API-Schlüssel.',
