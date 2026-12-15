@@ -4,6 +4,7 @@ import { Fragment } from 'react';
 import { CompareSearch } from '@/components/compare/CompareControls';
 import { CompareTable } from '@/components/compare/CompareTable';
 import { SavedComparison } from '@/components/compare/SavedComparison';
+import { CountView } from '@/components/stats/CountView';
 import { COMPARE_TEXT } from '@/lib/i18n/compare';
 import { formatNumber } from '@/lib/i18n/format';
 import { pageLang } from '@/lib/i18n/server';
@@ -34,6 +35,7 @@ export default async function ComparePage({ params, searchParams }: { params: Pa
 
   return (
     <main className="mx-auto w-full max-w-6xl px-4 pb-28 sm:px-6">
+      <CountView event="compare_view" />
       <header className="py-10">
         <h1 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">{t.heading}</h1>
         <p className="mt-3 max-w-2xl text-muted">{t.lead(num(COMPARE_MAX))}</p>

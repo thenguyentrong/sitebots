@@ -6,6 +6,7 @@ import { COMPARE_LIMIT } from '@/lib/compare/limit';
 import { FACT_GROUP, GROUP_ORDER, boundsOf, criterion, scoreAll, settingsToQuery, type GroupKey, type Missing, type Setting } from '@/lib/compare/score';
 import { BIPED_TEXT } from '@/lib/i18n/bipeds';
 import { localePath, type Lang } from '@/lib/i18n/config';
+import { countEvent } from '@/lib/stats/events';
 import { ui } from '@/lib/ui';
 import { cn } from '@/lib/utils';
 import { BipedTable, type SortState } from './BipedTable';
@@ -98,6 +99,7 @@ export function BipedExplorer({ data, lang, labels, initial }: {
   const compareHref = localePath('/compare?' + new URLSearchParams({ ids: selected.join(',') }).toString(), lang);
 
   const download = () => {
+    countEvent('csv_download');
     const csv = bipedCsv({ data, rows: ordered, scored, settings, missing, labels, lang, url: window.location.href });
     const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
     const link = document.createElement('a');
@@ -150,7 +152,7 @@ export function BipedExplorer({ data, lang, labels, initial }: {
               <button type="button" onClick={() => setSelected([])} className={cn(ui.btnGhost, ui.sm)}>{t.clearSelection}</button>
             </> : null}
             <button type="button" onClick={download} className={cn(ui.btnSecondary, ui.sm)}>{t.download}</button>
-            <button type="button" onClick={() => window.print()} className={cn(ui.btnSecondary, ui.sm)}>{t.print}</button>
+            <button type="button" onClick={() => { countEvent('print'); window.print(); }} className={cn(ui.btnSecondary, ui.sm)}>{t.print}</button>
             <button type="button" onClick={copyLink} className={cn(ui.btnGhost, ui.sm)}>{copied ? t.copied : t.copyLink}</button>
           </div>
         </div>

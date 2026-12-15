@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from '@/components/LocaleLink';
 import { BipedExplorer } from '@/components/bipeds/BipedExplorer';
+import { CountView } from '@/components/stats/CountView';
 import { loadBipeds } from '@/lib/compare/bipeds';
 import { FACT_ROWS, factLabel } from '@/lib/compare/facts';
 import { settingsFromQuery } from '@/lib/compare/score';
@@ -56,6 +57,7 @@ export default async function BipedsPage({ params, searchParams }: { params: Par
           <Link href="/robots" className={ui.btnGhost}>{lang === 'de' ? 'Alle Roboter' : 'All robots'}</Link>
         </div>
       </header>
+      <CountView event="bipeds_view" />
       <BipedExplorer data={data} lang={lang} labels={labels} initial={initial} />
     </main>
   );

@@ -4,6 +4,7 @@ import { CRITERIA, GROUP_ORDER, LEVEL_POINTS, PRESETS, criterion, scale, type Bo
 import { BIPED_TEXT } from '@/lib/i18n/bipeds';
 import type { Lang } from '@/lib/i18n/config';
 import { formatNumber } from '@/lib/i18n/format';
+import { countEvent } from '@/lib/stats/events';
 import { ui } from '@/lib/ui';
 import { cn } from '@/lib/utils';
 
@@ -18,7 +19,10 @@ export function ScorePanel({ settings, setSettings, missing, setMissing, bounds,
   const update = (key: CriterionKey, change: Partial<Setting>) => setSettings((list) => list.map((setting) => (setting.key === key ? { ...setting, ...change } : setting)));
   const remove = (key: CriterionKey) => setSettings((list) => list.filter((setting) => setting.key !== key));
   const add = (key: CriterionKey) => setSettings((list) => (list.some((setting) => setting.key === key) ? list : [...list, { key, weight: 5, dir: criterion(key)!.dir, must: null }]));
-  const preset = (name: keyof typeof PRESETS | 'clear') => setSettings(name === 'clear' ? [] : Object.entries(PRESETS[name]).map(([key, weight]) => ({ key: key as CriterionKey, weight: weight!, dir: criterion(key)!.dir, must: null })));
+  const preset = (name: keyof typeof PRESETS | 'clear') => {
+    countEvent(`preset_${name}`);
+    setSettings(name === 'clear' ? [] : Object.entries(PRESETS[name]).map(([key, weight]) => ({ key: key as CriterionKey, weight: weight!, dir: criterion(key)!.dir, must: null })));
+  };
   const unused = CRITERIA.filter((item) => !settings.some((setting) => setting.key === item.key));
   const num = (value: number, digits = 2) => formatNumber(value, lang, digits);
   const parse = (raw: string) => (raw.trim() === '' ? undefined : Number(raw.replace(',', '.')));

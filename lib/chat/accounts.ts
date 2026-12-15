@@ -17,6 +17,7 @@ type Store = {
   write(account: Account): Promise<void>;
   remove(uid: string): Promise<void>;
   count(): Promise<number>;
+  all(limit: number): Promise<Account[]>;
 };
 
 const blobPath = (uid: string) => 'users/' + uid + '.json';
@@ -42,6 +43,20 @@ const blobStore: Store = {
     } while (cursor);
     return total;
   },
+  async all(limit) {
+    const paths: string[] = [];
+    let cursor: string | undefined;
+    do {
+      const page = await list({ prefix: 'users/', cursor, limit: 1000 });
+      paths.push(...page.blobs.map((blob) => blob.pathname));
+      cursor = page.hasMore && paths.length < limit ? page.cursor : undefined;
+    } while (cursor);
+    const read = async (path: string) => {
+      const found = await get(path, { access: 'private', useCache: true }).catch(() => null);
+      return found?.statusCode === 200 ? JSON.parse(await new Response(found.stream).text()) as Account : null;
+    };
+    return (await Promise.all(paths.slice(0, limit).map(read))).filter((account): account is Account => account !== null);
+  },
 };
 
 export function diskStore(folder: string): Store {
@@ -51,6 +66,10 @@ export function diskStore(folder: string): Store {
     async write(account) { await mkdir(folder, { recursive: true }); await writeFile(file(account.uid), JSON.stringify(account)); },
     async remove(uid) { await rm(file(uid), { force: true }); },
     async count() { return (await readdir(folder).catch(() => [] as string[])).length; },
+    async all(limit) {
+      const names = (await readdir(folder).catch(() => [] as string[])).slice(0, limit);
+      return Promise.all(names.map(async (name) => JSON.parse(await readFile(join(folder, name), 'utf8')) as Account));
+    },
   };
 }
 
@@ -78,3 +97,5 @@ export const readAccount = (uid: string, source = store()) => source.read(uid);
 export const writeAccount = (account: Account, source = store()) => source.write(account);
 export const removeAccount = (uid: string, source = store()) => source.remove(uid);
 export const countAccounts = (source = store()) => source.count().catch(() => 0);
+/** Every account file, for the owner's numbers. Capped, because each one is a read. */
+export const allAccounts = (limit: number, source = store()) => source.all(limit).catch(() => [] as Account[]);

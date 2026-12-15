@@ -34,7 +34,7 @@ const box = 'rounded-lg border border-edge p-3 text-foreground';
 // the German text says the same as the English, sentence by sentence. A lawyer should read both.
 function English() {
   return <>
-    <p>Last updated: 20 November 2026. This page explains which personal data sitebots.org processes, why, and what rights you have. The site uses no analytics, no advertising and no tracking cookies.</p>
+    <p>Last updated: 15 December 2026. This page explains which personal data sitebots.org processes, why, and what rights you have. The site uses no analytics service, no advertising and no tracking cookies.</p>
 
     <Section n={1} title="Who is responsible">
       <p>{LEGAL_READY ? address : <>The operator named in the <Link href="/impressum" className="underline underline-offset-4">Impressum</Link></>}.{mail ? <> Email: {mail}</> : null}</p>
@@ -45,6 +45,7 @@ function English() {
       <p>The site is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA. For every page request Vercel processes your IP address, the page requested, the time, your browser and operating system, and the referring page, in short-lived server logs. This is needed to deliver the page and to protect it from attacks and overload.</p>
       <p>Legal basis: Art. 6(1)(f) GDPR, our interest in running the site safely. Vercel acts as our processor under a data processing agreement. Logs are kept for a short time by Vercel and then deleted.</p>
       <p>Fonts and almost all pictures are served from our own server. Nothing is loaded from Google Fonts or other font services.</p>
+      <p>On the comparison pages we count how often a page is opened, a preset is chosen and the table is downloaded or printed. We store only the total for each day. Your IP address, a cookie or anything else that could recognise your browser is not stored for this, and nothing is read from your device. Legal basis: Art. 6(1)(f) GDPR, our interest in knowing which parts of the site are used.</p>
     </Section>
 
     <Section n={3} title="Cookies and storage in your browser">
@@ -101,7 +102,7 @@ function English() {
 
 function German() {
   return <>
-    <p>Stand: 20. November 2026. Diese Seite erklärt, welche personenbezogenen Daten sitebots.org verarbeitet, warum, und welche Rechte Sie haben. Die Website nutzt keine Analyse-Tools, keine Werbung und keine Tracking-Cookies.</p>
+    <p>Stand: 15. Dezember 2026. Diese Seite erklärt, welche personenbezogenen Daten sitebots.org verarbeitet, warum, und welche Rechte Sie haben. Die Website nutzt keine Analyse-Tools, keine Werbung und keine Tracking-Cookies.</p>
 
     <Section n={1} title="Verantwortlicher">
       <p>{LEGAL_READY ? address : <>Der im <Link href="/impressum" className="underline underline-offset-4">Impressum</Link> genannte Betreiber</>}.{mail ? <> E-Mail: {mail}</> : null}</p>
@@ -112,6 +113,7 @@ function German() {
       <p>Die Website wird von Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA, gehostet. Bei jedem Seitenaufruf verarbeitet Vercel Ihre IP-Adresse, die aufgerufene Seite, die Uhrzeit, Ihren Browser und Ihr Betriebssystem sowie die verweisende Seite in kurzlebigen Server-Protokollen. Das ist nötig, um die Seite auszuliefern und sie vor Angriffen und Überlastung zu schützen.</p>
       <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO, unser Interesse an einem sicheren Betrieb. Vercel ist unser Auftragsverarbeiter nach einem Auftragsverarbeitungsvertrag. Die Protokolle werden von Vercel kurz aufbewahrt und dann gelöscht.</p>
       <p>Schriften und fast alle Bilder kommen von unserem eigenen Server. Von Google Fonts oder anderen Schriftdiensten wird nichts geladen.</p>
+      <p>Auf den Vergleichsseiten zählen wir, wie oft eine Seite geöffnet, eine Vorgabe gewählt und die Tabelle heruntergeladen oder gedruckt wird. Wir speichern nur die Summe für jeden Tag. Ihre IP-Adresse, ein Cookie oder etwas anderes, das Ihren Browser wiedererkennen könnte, wird dafür nicht gespeichert, und von Ihrem Gerät wird nichts ausgelesen. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO, unser Interesse daran zu wissen, welche Teile der Website genutzt werden.</p>
     </Section>
 
     <Section n={3} title="Cookies und Speicher in Ihrem Browser">

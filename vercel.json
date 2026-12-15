@@ -1,4 +1,7 @@
 {
   "regions": ["fra1"],
-  "crons": [{ "path": "/api/cron/purge-chats", "schedule": "0 4 * * 1" }]
+  "crons": [
+    { "path": "/api/cron/purge-chats", "schedule": "0 4 * * 1" },
+    { "path": "/api/cron/flush-stats", "schedule": "20 0 * * *" }
+  ]
 }

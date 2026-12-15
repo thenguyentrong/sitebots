@@ -145,6 +145,13 @@ export async function chatOverview(limit: number, source = shelf(), now = new Da
   };
 }
 
+/** The newest chats, whole, for the owner's numbers. Capped, because each chat is one read. */
+export async function recentChats(limit: number, source = shelf()): Promise<{ chats: Chat[]; total: number }> {
+  const entries = (await source.entries()).sort((a, b) => b.savedAt.getTime() - a.savedAt.getTime());
+  const chats = (await Promise.all(entries.slice(0, limit).map((entry) => source.read(entry.id, false)))).filter((chat): chat is Chat => chat !== null);
+  return { chats, total: entries.length };
+}
+
 export type ReportData = { startedAt: string; brief: BriefFact[]; options: ChatOption[]; leftOut: LeftOut[]; messages: MessageRow[] };
 
 export type MessageRow = { id: string; role: string; content: string; robots: string[]; trace: string[]; costUsd: number; createdAt: string };
